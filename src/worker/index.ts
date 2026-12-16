@@ -1,5 +1,6 @@
 import { Hono } from "hono";
 import { requireAccess, type AccessIdentity } from "./access";
+import { api } from "./routes";
 import { enqueueAuctionHouses, processAuctionHouse, type AuctionJob } from "./jobs/auctions";
 import { pollCharacters } from "./jobs/characters";
 import { dailyMaintenance } from "./jobs/maintenance";
@@ -10,11 +11,8 @@ app.use("*", requireAccess);
 
 app.get("/api/health", (c) => c.json({ ok: true, identity: c.get("identity").kind }));
 
-// Per-endpoint health so each panel can show "stale since …" instead of blanking.
-app.get("/api/status", async (c) => {
-  const { results } = await c.env.DB.prepare("SELECT * FROM endpoint_status ORDER BY endpoint").all();
-  return c.json(results);
-});
+
+app.route("/api", api);
 
 // Phase 3: addon upload (zod-validated, 1 MB cap, content-hash dedupe via ingest_log).
 app.post("/api/ingest", (c) => c.json({ error: "not implemented (phase 3)" }, 501));
