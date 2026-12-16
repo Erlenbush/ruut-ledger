@@ -1,0 +1,3632 @@
+{
+  "status": 200,
+  "body": {
+    "1378": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1378?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1378,
+      "name": "Elixir of Minor Strength",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1378?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1378
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2454?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Minor Strength",
+        "id": 2454
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2449?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Earthroot",
+            "id": 2449
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/765?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Silverleaf",
+            "id": 765
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1379": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1379?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1379,
+      "name": "Minor Mana Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1379?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1379
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2455?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Minor Mana Potion",
+        "id": 2455
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/785?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mageroyal",
+            "id": 785
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1380": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1380?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1380,
+      "name": "Minor Rejuvenation Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1380?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1380
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2456?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Minor Rejuvenation Potion",
+        "id": 2456
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/785?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mageroyal",
+            "id": 785
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1382": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1382?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1382,
+      "name": "Elixir of Minor Fortitude",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1382?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1382
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2458?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Minor Fortitude",
+        "id": 2458
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2449?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Earthroot",
+            "id": 2449
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1383": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1383?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1383,
+      "name": "Swiftness Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1383?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1383
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2459?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Swiftness Potion",
+        "id": 2459
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2452?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Swiftthistle",
+            "id": 2452
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2450?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Briarthorn",
+            "id": 2450
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1419": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1419?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1419,
+      "name": "Herbalism",
+      "description": "How to find and gather more difficult to harvest herbs.   Gives a potential herbalism skill of 150.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1419?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1419
+      },
+      "rank": 2
+    },
+    "1535": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1535?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1535,
+      "name": "Charred Wolf Meat",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1535?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1535
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2679?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Charred Wolf Meat",
+        "id": 2679
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2672?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stringy Wolf Meat",
+            "id": 2672
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1536": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1536?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1536,
+      "name": "Spiced Wolf Meat",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1536?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1536
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2680?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Spiced Wolf Meat",
+        "id": 2680
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2672?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stringy Wolf Meat",
+            "id": 2672
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2678?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mild Spices",
+            "id": 2678
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1537": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1537?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1537,
+      "name": "Roasted Boar Meat",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1537?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1537
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2681?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Roasted Boar Meat",
+        "id": 2681
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/769?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Chunk of Boar Meat",
+            "id": 769
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1538": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1538?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1538,
+      "name": "Coyote Steak",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1538?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1538
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2684?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Coyote Steak",
+        "id": 2684
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2673?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Coyote Meat",
+            "id": 2673
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1814": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1814?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1814,
+      "name": "Elixir of Wisdom",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1814?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1814
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3383?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Wisdom",
+        "id": 3383
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/785?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mageroyal",
+            "id": 785
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2450?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Briarthorn",
+            "id": 2450
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1816": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1816?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1816,
+      "name": "Lesser Mana Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1816?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1816
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3385?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Lesser Mana Potion",
+        "id": 3385
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/785?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mageroyal",
+            "id": 785
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3820?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stranglekelp",
+            "id": 3820
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1819": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1819?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1819,
+      "name": "Lesser Troll's Blood Elixir",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1819?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1819
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3388?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Lesser Troll's Blood Elixir",
+        "id": 3388
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2453?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Bruiseweed",
+            "id": 2453
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2450?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Briarthorn",
+            "id": 2450
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1820": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1820?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1820,
+      "name": "Elixir of Lesser Defense",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1820?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1820
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3389?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Lesser Defense",
+        "id": 3389
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3355?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wild Steelbloom",
+            "id": 3355
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3820?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stranglekelp",
+            "id": 3820
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1832": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1832?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1832,
+      "name": "Minor Troll's Blood Elixir",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1832?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1832
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3382?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Minor Troll's Blood Elixir",
+        "id": 3382
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2449?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Earthroot",
+            "id": 2449
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1838": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1838?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1838,
+      "name": "Linen Bandage",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1838?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1838
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/1251?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Linen Bandage",
+        "id": 1251
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2589?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Linen Cloth",
+            "id": 2589
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1839": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1839?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1839,
+      "name": "Heavy Linen Bandage",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1839?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1839
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/2581?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Heavy Linen Bandage",
+        "id": 2581
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2589?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Linen Cloth",
+            "id": 2589
+          },
+          "quantity": 2
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1840": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1840?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1840,
+      "name": "Wool Bandage",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1840?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1840
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3530?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Wool Bandage",
+        "id": 3530
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2592?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wool Cloth",
+            "id": 2592
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1841": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1841?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1841,
+      "name": "Heavy Wool Bandage",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1841?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1841
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3531?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Heavy Wool Bandage",
+        "id": 3531
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2592?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wool Cloth",
+            "id": 2592
+          },
+          "quantity": 2
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1931": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1931?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1931,
+      "name": "Lesser Invisibility Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1931?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1931
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3823?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Lesser Invisibility Potion",
+        "id": 3823
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3818?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Fadeleaf",
+            "id": 3818
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3355?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wild Steelbloom",
+            "id": 3355
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1933": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1933?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1933,
+      "name": "Elixir of Lesser Fortitude",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1933?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1933
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3825?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Lesser Fortitude",
+        "id": 3825
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3355?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wild Steelbloom",
+            "id": 3355
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "1935": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/1935?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 1935,
+      "name": "Mana Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/1935?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 1935
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/3827?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Mana Potion",
+        "id": 3827
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3820?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stranglekelp",
+            "id": 3820
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3356?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Kingsblood",
+            "id": 3356
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "2907": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/2907?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 2907,
+      "name": "Minor Discolored Healing Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/2907?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 2907
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/4596?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Minor Discolored Healing Potion",
+        "id": 4596
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/730?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Murloc Eye",
+            "id": 730
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "3964": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/3964?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 3964,
+      "name": "Boiled Clams",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/3964?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 3964
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/5525?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Boiled Clams",
+        "id": 5525
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/5503?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Clam Meat",
+            "id": 5503
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/159?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Refreshing Spring Water",
+            "id": 159
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "4176": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4176?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4176,
+      "name": "Draught of Water Breathing",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4176?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4176
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/5996?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Draught of Water Breathing",
+        "id": 5996
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3820?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stranglekelp",
+            "id": 3820
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/6370?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Blackmouth Oil",
+            "id": 6370
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "4178": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4178?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4178,
+      "name": "Elixir of Minor Defense",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4178?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4178
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/5997?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Minor Defense",
+        "id": 5997
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/765?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Silverleaf",
+            "id": 765
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "4344": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4344?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4344,
+      "name": "Fishing",
+      "description": "Equip a fishing pole and find a body of water to fish.  Right-Click on the bob in the water when it splashes to catch your fish.  Higher skill increases your chance of fishing successfully in higher level areas.\r\n",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4344?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4344
+      },
+      "rank": 1
+    },
+    "4393": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4393?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4393,
+      "name": "Blackmouth Oil",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4393?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4393
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6370?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Blackmouth Oil",
+        "id": 6370
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/6358?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Oily Blackmouth",
+            "id": 6358
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "4394": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4394?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4394,
+      "name": "Fire Oil",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4394?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4394
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6371?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Fire Oil",
+        "id": 6371
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/6359?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Firefin Snapper",
+            "id": 6359
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 2
+      }
+    },
+    "4395": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4395?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4395,
+      "name": "Swim Speed Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4395?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4395
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6372?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Swim Speed Potion",
+        "id": 6372
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2452?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Swiftthistle",
+            "id": 2452
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/6370?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Blackmouth Oil",
+            "id": 6370
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "4396": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4396?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4396,
+      "name": "Elixir of Fire Power",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4396?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4396
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6373?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Fire Power",
+        "id": 6373
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/6371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Fire Oil",
+            "id": 6371
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3356?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Kingsblood",
+            "id": 3356
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "4414": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4414?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4414,
+      "name": "Silk Bandage",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4414?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4414
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6450?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Silk Bandage",
+        "id": 6450
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/4306?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Silk Cloth",
+            "id": 4306
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "4415": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4415?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4415,
+      "name": "Heavy Silk Bandage",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4415?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4415
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6451?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Heavy Silk Bandage",
+        "id": 6451
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/4306?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Silk Cloth",
+            "id": 4306
+          },
+          "quantity": 2
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "4417": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4417?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4417,
+      "name": "Anti-Venom",
+      "description": "Creates 3 Vials of Anti-Venom.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4417?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4417
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6452?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Anti-Venom",
+        "id": 6452
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/1475?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Small Venom Sac",
+            "id": 1475
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 3
+      }
+    },
+    "4786": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/4786?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 4786,
+      "name": "Herb Baked Egg",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/4786?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 4786
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6888?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Herb Baked Egg",
+        "id": 6888
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/6889?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Small Egg",
+            "id": 6889
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2678?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mild Spices",
+            "id": 2678
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "5767": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/5767?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 5767,
+      "name": "Mageweave Bandage",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/5767?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 5767
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/8544?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Mageweave Bandage",
+        "id": 8544
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/4338?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mageweave Cloth",
+            "id": 4338
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "5997": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/5997?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 5997,
+      "name": "Elixir of Agility",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/5997?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 5997
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/8949?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Agility",
+        "id": 8949
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3820?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stranglekelp",
+            "id": 3820
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "5998": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/5998?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 5998,
+      "name": "Elixir of Defense",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/5998?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 5998
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/8951?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Defense",
+        "id": 8951
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3355?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wild Steelbloom",
+            "id": 3355
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "5999": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/5999?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 5999,
+      "name": "Oil of Immolation",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/5999?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 5999
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/8956?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Oil of Immolation",
+        "id": 8956
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/4625?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Firebloom",
+            "id": 4625
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6000": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6000?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6000,
+      "name": "Greater Mana Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6000?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6000
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/6149?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Greater Mana Potion",
+        "id": 6149
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3358?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Khadgar's Whisker",
+            "id": 3358
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6007": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6007?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6007,
+      "name": "Philosopher's Stone",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6007?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6007
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/9149?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Philosopher's Stone",
+        "id": 9149
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3575?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Iron Bar",
+            "id": 3575
+          },
+          "quantity": 4
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/9262?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Black Vitriol",
+            "id": 9262
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8831?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Purple Lotus",
+            "id": 8831
+          },
+          "quantity": 4
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/4625?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Firebloom",
+            "id": 4625
+          },
+          "quantity": 4
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6008": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6008?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6008,
+      "name": "Draught of Detect Undead",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6008?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6008
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/9154?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Draught of Detect Undead",
+        "id": 9154
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8836?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Arthas' Tears",
+            "id": 8836
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6009": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6009?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6009,
+      "name": "Arcane Elixir",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6009?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6009
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/9155?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Arcane Elixir",
+        "id": 9155
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8839?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Blindweed",
+            "id": 8839
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6010": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6010?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6010,
+      "name": "Invisibility Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6010?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6010
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/9172?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Invisibility Potion",
+        "id": 9172
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8845?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Ghost Mushroom",
+            "id": 8845
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8838?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Sungrass",
+            "id": 8838
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6011": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6011?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6011,
+      "name": "Elixir of Greater Intellect",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6011?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6011
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/9179?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Greater Intellect",
+        "id": 9179
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8839?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Blindweed",
+            "id": 8839
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3358?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Khadgar's Whisker",
+            "id": 3358
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6013": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6013?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6013,
+      "name": "Elixir of Greater Agility",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6013?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6013
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/9187?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Greater Agility",
+        "id": 9187
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8838?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Sungrass",
+            "id": 8838
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6019": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6019?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6019,
+      "name": "Draught of Detect Demon",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6019?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6019
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/9233?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Draught of Detect Demon",
+        "id": 9233
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8846?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Gromsblood",
+            "id": 8846
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "6216": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6216?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6216,
+      "name": "Herbalism",
+      "description": "How to find and gather more difficult to harvest herbs.   Gives a potential herbalism skill of 300.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6216?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6216
+      },
+      "rank": 2
+    },
+    "6848": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/6848?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 6848,
+      "name": "Catseye Draught",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/6848?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 6848
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/10592?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Catseye Draught",
+        "id": 10592
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3818?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Fadeleaf",
+            "id": 3818
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "8596": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/8596?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 8596,
+      "name": "Dreamless Sleep Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/8596?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 8596
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/12190?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Dreamless Sleep Potion",
+        "id": 12190
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8831?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Purple Lotus",
+            "id": 8831
+          },
+          "quantity": 3
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "9840": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/9840?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 9840,
+      "name": "Transmute: Arcanite",
+      "description": "Transmutes a bar of Thorium and an Arcane Crystal into an Arcanite Bar.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/9840?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 9840
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/12360?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Arcanite Bar",
+        "id": 12360
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/12359?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Thorium Bar",
+            "id": 12359
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/12363?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Arcane Crystal",
+            "id": 12363
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "9936": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/9936?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 9936,
+      "name": "Stonescale Oil",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/9936?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 9936
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/13423?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Stonescale Oil",
+        "id": 13423
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/13422?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stonescale Eel",
+            "id": 13422
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 2
+      }
+    },
+    "9938": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/9938?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 9938,
+      "name": "Superior Mana Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/9938?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 9938
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/13443?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Superior Mana Potion",
+        "id": 13443
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8838?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Sungrass",
+            "id": 8838
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8839?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Blindweed",
+            "id": 8839
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "11977": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/11977?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 11977,
+      "name": "Gingerbread Cookie",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/11977?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 11977
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/17197?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Gingerbread Cookie",
+        "id": 17197
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/6889?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Small Egg",
+            "id": 6889
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/17194?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Holiday Spices",
+            "id": 17194
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "12322": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/12322?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 12322,
+      "name": "Draught of Greater Water Breathing",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/12322?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 12322
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/18294?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Draught of Greater Water Breathing",
+        "id": 18294
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/7972?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Ichor of Undeath",
+            "id": 7972
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8831?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Purple Lotus",
+            "id": 8831
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "52640": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/52640?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 52640,
+      "name": "Basic Campfire",
+      "description": "Craft a Basic Campfire.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/52640?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 52640
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/279981?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Basic Campfire Kit",
+        "id": 279981
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/4470?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Simple Wood",
+            "id": 4470
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "52641": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/52641?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 52641,
+      "name": "First Aid Kit",
+      "description": "Craft a First Aid Kit.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/52641?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 52641
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/279968?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "First Aid Kit",
+        "id": 279968
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/1251?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Linen Bandage",
+            "id": 1251
+          },
+          "quantity": 3
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/159?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Refreshing Spring Water",
+            "id": 159
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "52642": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/52642?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 52642,
+      "name": "Incense Candle",
+      "description": "Craft an Incense Candle.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/52642?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 52642
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/279962?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Incense Candle",
+        "id": 279962
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/765?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Silverleaf",
+            "id": 765
+          },
+          "quantity": 1
+        }
+      ],
+      "rank": 1,
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "52646": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/52646?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 52646,
+      "name": "Mana Well",
+      "description": "Craft a Mana Well.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/52646?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 52646
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/279956?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Mana Well",
+        "id": 279956
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "rank": 1,
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "52729": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/52729?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 52729,
+      "name": "Major Discolored Healing Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/52729?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 52729
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/241650?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Major Discolored Healing Potion",
+        "id": 241650
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/13466?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Plaguebloom",
+            "id": 13466
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/730?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Murloc Eye",
+            "id": 730
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54117": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54117?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54117,
+      "name": "Herbalism",
+      "description": "How to find and gather more difficult to harvest herbs.   Gives a potential herbalism skill of 300.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54117?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54117
+      },
+      "rank": 4
+    },
+    "54191": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54191?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54191,
+      "name": "Minor Healing Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54191?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54191
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/118?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Minor Healing Potion",
+        "id": 118
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2678?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mild Spices",
+            "id": 2678
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54192": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54192?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54192,
+      "name": "Lesser Healing Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54192?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54192
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/858?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Lesser Healing Potion",
+        "id": 858
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2678?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mild Spices",
+            "id": 2678
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2450?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Briarthorn",
+            "id": 2450
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54193": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54193?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54193,
+      "name": "Healing Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54193?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54193
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/929?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Healing Potion",
+        "id": 929
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2692?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Hot Spices",
+            "id": 2692
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2453?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Bruiseweed",
+            "id": 2453
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54200": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54200?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54200,
+      "name": "Superior Discolored Healing Potion",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54200?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54200
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/247242?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Superior Discolored Healing Potion",
+        "id": 247242
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8838?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Sungrass",
+            "id": 8838
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/730?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Murloc Eye",
+            "id": 730
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54210": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54210?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54210,
+      "name": "Minor Arcane Elixir",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54210?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54210
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/247754?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Minor Arcane Elixir",
+        "id": 247754
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Peacebloom",
+            "id": 2447
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54211": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54211?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54211,
+      "name": "Elixir of Minor Force",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54211?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54211
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/247755?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Minor Force",
+        "id": 247755
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/765?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Silverleaf",
+            "id": 765
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54453": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54453?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54453,
+      "name": "Cerulean Dye",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54453?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54453
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/249409?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Cerulean Dye",
+        "id": 249409
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/249399?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Frilled Lichen",
+            "id": 249399
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54454": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54454?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54454,
+      "name": "Magenta Dye",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54454?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54454
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/249430?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Magenta Dye",
+        "id": 249430
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/249424?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Rosecap",
+            "id": 249424
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54455": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54455?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54455,
+      "name": "Viridian Dye",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54455?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54455
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/249431?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Viridian Dye",
+        "id": 249431
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/249274?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Stranglevine",
+            "id": 249274
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/8925?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Crystal Vial",
+            "id": 8925
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54456": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54456?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54456,
+      "name": "Sulfuric Acid",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54456?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54456
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/249410?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Sulfuric Acid",
+        "id": 249410
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/249391?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Pyrite",
+            "id": 249391
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Empty Vial",
+            "id": 3371
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "54556": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/54556?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 54556,
+      "name": "Elixir of Strength",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/54556?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 54556
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/250349?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Elixir of Strength",
+        "id": 250349
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3355?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wild Steelbloom",
+            "id": 3355
+          },
+          "quantity": 3
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3821?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Goldthorn",
+            "id": 3821
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Leaded Vial",
+            "id": 3372
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "55743": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/55743?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 55743,
+      "name": "Woolen Tourniquet",
+      "description": "Creates a Woolen Tourniquet.",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/55743?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 55743
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/255720?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Woolen Tourniquet",
+        "id": 255720
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2592?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wool Cloth",
+            "id": 2592
+          },
+          "quantity": 2
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2321?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Fine Thread",
+            "id": 2321
+          },
+          "quantity": 2
+        }
+      ],
+      "crafted_quantity": {
+        "value": 1
+      }
+    },
+    "55747": {
+      "_links": {
+        "self": {
+          "href": "https://us.api.blizzard.com/data/wow/recipe/55747?namespace=static-1.60.1_70399-forever-us"
+        }
+      },
+      "id": 55747,
+      "name": "Simple Poultice",
+      "media": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/media/recipe/55747?namespace=static-1.60.1_70399-forever-us"
+        },
+        "id": 55747
+      },
+      "crafted_item": {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/item/255716?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Simple Poultice",
+        "id": 255716
+      },
+      "reagents": [
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3174?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Spider Ichor",
+            "id": 3174
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2678?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Mild Spices",
+            "id": 2678
+          },
+          "quantity": 1
+        },
+        {
+          "reagent": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/2723?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Bottle of Dalaran Noir",
+            "id": 2723
+          },
+          "quantity": 1
+        }
+      ],
+      "crafted_quantity": {
+        "value": 3
+      }
+    }
+  }
+}

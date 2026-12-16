@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/data/wow/media/item/10041?namespace=static-1.60.1_70399-forever-us"
+      }
+    },
+    "assets": [
+      {
+        "key": "icon",
+        "value": "https://render.worldofwarcraft.com/forever-us/icons/56/132767.jpg",
+        "file_data_id": 132767
+      }
+    ],
+    "id": 10041
+  },
+  "ms": 82,
+  "bytes": 260,
+  "url": "/data/wow/media/item/10041?namespace=static-forever-us&locale=en_US"
+}

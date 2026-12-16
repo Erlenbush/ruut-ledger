@@ -64,8 +64,7 @@ export async function streamListings(body: ReadableStream<Uint8Array>, agg: Auct
   return { bad };
 }
 
-export async function enqueueAuctionHouses(env: Env): Promise<void> {
-  const api = new BlizzardClient(env);
+export async function enqueueAuctionHouses(env: Env, api = new BlizzardClient(env), now = Math.floor(Date.now() / 1000)): Promise<void> {
   const res = await api.get(`/data/wow/ruleset/${env.RULESET_ID}/auctions/`, "dynamic");
   await recordEndpoint(env.DB, "auctions:index", res);
   if (!res.ok) return;
@@ -75,7 +74,6 @@ export async function enqueueAuctionHouses(env: Env): Promise<void> {
     return;
   }
 
-  const now = Math.floor(Date.now() / 1000);
   const hour = now - (now % 3600);
   const match = new RegExp(env.AUCTION_HOUSE_MATCH, "i");
 
@@ -87,8 +85,10 @@ export async function enqueueAuctionHouses(env: Env): Promise<void> {
   );
   if (upserts.length) await env.DB.batch(upserts);
 
+  // AUCTION_HOUSE_IDS (D-009) pins exact houses; otherwise match by name.
+  const pinned = new Set((env.AUCTION_HOUSE_IDS ?? "").split(",").map((s) => Number(s.trim())).filter(Boolean));
   const jobs = parsed.data.auctions
-    .filter((h) => match.test(h.name))
+    .filter((h) => (pinned.size ? pinned.has(h.id) : match.test(h.name)))
     .map((h) => ({ body: { houseId: h.id, houseName: h.name, hour } satisfies AuctionJob }));
   if (jobs.length === 0) {
     console.warn(`no auction house matched /${env.AUCTION_HOUSE_MATCH}/i`, parsed.data.auctions.map((h) => h.name));
@@ -97,23 +97,24 @@ export async function enqueueAuctionHouses(env: Env): Promise<void> {
   await env.AUCTION_QUEUE.sendBatch(jobs);
 }
 
-/** Items worth storing prices for: watchlist + equipped + latest inventory. */
-async function trackedItemIds(db: D1Database): Promise<Set<number>> {
+/** Items worth storing prices for: watchlist + equipped + latest bags + known recipes' reagents and outputs. */
+export async function trackedItemIds(db: D1Database): Promise<Set<number>> {
   const { results } = await db
     .prepare(
       `SELECT item_id FROM watchlist
        UNION SELECT item_id FROM equipment WHERE valid_to IS NULL
+       UNION SELECT rr.item_id FROM recipe_reagents rr JOIN character_recipes cr ON cr.recipe_id = rr.recipe_id
+       UNION SELECT r.crafted_item_id FROM recipes r JOIN character_recipes cr ON cr.recipe_id = r.recipe_id
+         WHERE r.crafted_item_id IS NOT NULL
        UNION SELECT i.item_id FROM inventory i
          JOIN (SELECT character_id, MAX(ts) AS ts FROM inventory GROUP BY character_id) latest
            ON latest.character_id = i.character_id AND latest.ts = i.ts`,
     )
     .all<{ item_id: number }>();
-  // Phase 2 adds recipe reagents/outputs (needs a recipes table; see docs/decisions.md D-004).
   return new Set(results.map((r) => r.item_id));
 }
 
-export async function processAuctionHouse(env: Env, job: AuctionJob): Promise<void> {
-  const api = new BlizzardClient(env);
+export async function processAuctionHouse(env: Env, job: AuctionJob, api = new BlizzardClient(env)): Promise<void> {
   const tracked = await trackedItemIds(env.DB);
   const agg = new AuctionAggregator(tracked);
   const base = `/data/wow/ruleset/${env.RULESET_ID}/auctions/${job.houseId}`;

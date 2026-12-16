@@ -34,7 +34,9 @@ const MAX_429_RETRIES = 3;
 
 export class BlizzardClient {
   constructor(
-    private readonly env: Pick<Env, "BLIZZARD_CLIENT_ID" | "BLIZZARD_CLIENT_SECRET" | "BLIZZARD_REGION">,
+    private readonly env: Pick<Env, "BLIZZARD_CLIENT_ID" | "BLIZZARD_CLIENT_SECRET" | "BLIZZARD_REGION"> & {
+      BLIZZARD_ACCESS_TOKEN?: string;
+    },
     // Wrap rather than store `fetch` itself: calling the global as a method
     // (`this.fetchImpl(...)`) throws "Illegal invocation" in workerd.
     private readonly fetchImpl: typeof fetch = (input, init) => fetch(input, init),
@@ -49,6 +51,8 @@ export class BlizzardClient {
   }
 
   async token(): Promise<string> {
+    // Local dev only: a pre-issued client-credentials token (valid 24 h).
+    if (this.env.BLIZZARD_ACCESS_TOKEN) return this.env.BLIZZARD_ACCESS_TOKEN;
     if (cachedToken && cachedToken.expiresAt - 60_000 > Date.now()) return cachedToken.token;
     const basic = btoa(`${this.env.BLIZZARD_CLIENT_ID}:${this.env.BLIZZARD_CLIENT_SECRET}`);
     const res = await this.fetchImpl(OAUTH_TOKEN_URL, {

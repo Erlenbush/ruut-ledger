@@ -8,6 +8,10 @@ interface Env {
   VAPID_PRIVATE_KEY?: string;
   /** Optional: pin the uploader's service-token client id (Access `common_name`). */
   INGEST_CLIENT_ID?: string;
+  /** Local dev only: pre-issued client-credentials token; skips the OAuth exchange. */
+  BLIZZARD_ACCESS_TOKEN?: string;
+  /** Pin auction house ids to price (comma-separated); overrides AUCTION_HOUSE_MATCH. */
+  AUCTION_HOUSE_IDS?: string;
   /** Local dev only; honored only for localhost requests. */
   DEV_BYPASS_ACCESS?: string;
 }

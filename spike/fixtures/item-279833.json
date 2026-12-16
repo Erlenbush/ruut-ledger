@@ -1,0 +1,11 @@
+{
+  "status": 404,
+  "body": {
+    "code": 404,
+    "type": "BLZWEBAPI00000404",
+    "detail": "Not Found"
+  },
+  "ms": 75,
+  "bytes": 60,
+  "url": "/data/wow/item/279833?namespace=static-forever-us&locale=en_US"
+}

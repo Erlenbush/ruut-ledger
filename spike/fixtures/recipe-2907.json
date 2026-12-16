@@ -1,0 +1,63 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/data/wow/recipe/2907?namespace=static-1.60.1_70399-forever-us"
+      }
+    },
+    "id": 2907,
+    "name": "Minor Discolored Healing Potion",
+    "media": {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/media/recipe/2907?namespace=static-1.60.1_70399-forever-us"
+      },
+      "id": 2907
+    },
+    "crafted_item": {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/item/4596?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Minor Discolored Healing Potion",
+      "id": 4596
+    },
+    "reagents": [
+      {
+        "reagent": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/3371?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Empty Vial",
+          "id": 3371
+        },
+        "quantity": 1
+      },
+      {
+        "reagent": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/2447?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Peacebloom",
+          "id": 2447
+        },
+        "quantity": 1
+      },
+      {
+        "reagent": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/730?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Murloc Eye",
+          "id": 730
+        },
+        "quantity": 1
+      }
+    ],
+    "crafted_quantity": {
+      "value": 1
+    }
+  },
+  "ms": 103,
+  "bytes": 1007,
+  "url": "/data/wow/recipe/2907?namespace=static-forever-us&locale=en_US"
+}

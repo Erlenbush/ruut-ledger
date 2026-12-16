@@ -7,5 +7,5 @@
     "types": ["node"]
   },
   "include": ["vite.config.ts", "vitest.config.ts", "test", "src/shared"],
-  "exclude": ["test/worker"]
+  "exclude": ["test/worker", "test/integration"]
 }
