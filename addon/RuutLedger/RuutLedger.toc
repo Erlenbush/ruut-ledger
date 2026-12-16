@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Ruut Ledger
+## Notes: Records gold, bags and bank for the Ruut Ledger site. Writes only to its own SavedVariables.
+## Author: Stephen
+## Version: 0.1.0
+## SavedVariables: RuutLedgerDB
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+
+RuutLedger.lua

@@ -1,0 +1,48 @@
+{
+  "addonSchema": 1,
+  "characters": [
+    {
+      "bags": [
+        [
+          2447,
+          8
+        ],
+        [
+          10041,
+          1
+        ]
+      ],
+      "bagsTs": 1800000120,
+      "bank": [
+        [
+          2447,
+          20
+        ]
+      ],
+      "bankTs": 1800000120,
+      "class": "PRIEST",
+      "faction": "Alliance",
+      "guid": "Player-4372-0ABCDEF0",
+      "level": 52,
+      "money": 100600,
+      "moneyLog": [
+        [
+          1800000120,
+          100598
+        ],
+        [
+          1800000120,
+          100599
+        ],
+        [
+          1800000120,
+          100600
+        ]
+      ],
+      "moneyTs": 1800000120,
+      "name": "Ruut"
+    }
+  ],
+  "schema": 1,
+  "uploader": "0.1.0"
+}
