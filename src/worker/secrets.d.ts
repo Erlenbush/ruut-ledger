@@ -1,0 +1,13 @@
+// Secrets set with `wrangler secret put` (and .dev.vars locally).
+// `wrangler types` only sees these if .dev.vars exists, so declare them here.
+interface Env {
+  BLIZZARD_CLIENT_ID: string;
+  BLIZZARD_CLIENT_SECRET: string;
+  ACCESS_AUD: string;
+  VAPID_PUBLIC_KEY?: string;
+  VAPID_PRIVATE_KEY?: string;
+  /** Optional: pin the uploader's service-token client id (Access `common_name`). */
+  INGEST_CLIENT_ID?: string;
+  /** Local dev only; honored only for localhost requests. */
+  DEV_BYPASS_ACCESS?: string;
+}

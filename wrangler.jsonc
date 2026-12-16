@@ -1,0 +1,72 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ruut-ledger",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Access must not be bypassable: no *.workers.dev route, no preview URLs.
+  // Attach the custom domain once the hostname is chosen (docs/tasks.md).
+  "workers_dev": false,
+  "preview_urls": false,
+  // "routes": [{ "pattern": "ledger.example.com", "custom_domain": true }],
+
+  "assets": {
+    "directory": "./dist/client",
+    "not_found_handling": "single-page-application",
+    // Run the Worker before every asset so the Access JWT check covers the
+    // whole site, not just /api (defense in depth behind the Access edge).
+    "run_worker_first": true,
+    "binding": "ASSETS"
+  },
+
+  "observability": { "enabled": true },
+
+  "triggers": {
+    "crons": [
+      "5 * * * *",   // character poll
+      "20 * * * *",  // auction fan-out: enqueue one message per Alliance house
+      "40 3 * * *"   // daily maintenance
+    ]
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ruut-ledger",
+      "database_id": "REPLACE_AFTER_wrangler_d1_create",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  "r2_buckets": [{ "binding": "RAW", "bucket_name": "ruut-ledger-raw" }],
+
+  // One auction house per consumer invocation: each gets its own 15-min CPU
+  // budget and its own 128 MB isolate pass. max_concurrency 1 keeps two
+  // 9 MB parses from sharing an isolate.
+  "queues": {
+    "producers": [{ "binding": "AUCTION_QUEUE", "queue": "ruut-ledger-auctions" }],
+    "consumers": [
+      {
+        "queue": "ruut-ledger-auctions",
+        "max_batch_size": 1,
+        "max_concurrency": 1,
+        "max_retries": 2,
+        "dead_letter_queue": "ruut-ledger-auctions-dlq"
+      }
+    ]
+  },
+
+  "vars": {
+    "BLIZZARD_REGION": "us",
+    "RULESET_ID": "1",
+    "FACTION": "ALLIANCE",
+    "CHARACTER_SLUGS": "ruut-kit",
+    // Regex on auction-house names selecting the houses to price. UNVERIFIED:
+    // confirm Alliance house naming from the phase 0 index fixture.
+    "AUCTION_HOUSE_MATCH": "alliance",
+    "ACCESS_TEAM_DOMAIN": "https://REPLACE.cloudflareaccess.com"
+  }
+  // Secrets (wrangler secret put): BLIZZARD_CLIENT_ID, BLIZZARD_CLIENT_SECRET,
+  // ACCESS_AUD, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Ruut Ledger",
+  "short_name": "Ledger",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14110d",
+  "theme_color": "#14110d",
+  "icons": []
+}

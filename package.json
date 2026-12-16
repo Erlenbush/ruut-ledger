@@ -1,0 +1,43 @@
+{
+  "name": "ruut-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "cf-typegen": "wrangler types src/worker/worker-configuration.d.ts",
+    "db:migrate:local": "wrangler d1 migrations apply ruut-ledger --local",
+    "db:migrate:remote": "wrangler d1 migrations apply ruut-ledger --remote",
+    "spike:token": "node --env-file=spike/.env spike/01-profile.mjs",
+    "spike:oauth": "node --env-file=spike/.env spike/02-oauth-gold.mjs",
+    "spike:auctions": "node --env-file=spike/.env spike/03-auctions.mjs",
+    "spike:items": "node --env-file=spike/.env spike/04-item-coverage.mjs"
+  },
+  "dependencies": {
+    "@streamparser/json": "^0.0.26",
+    "hono": "^5.0.3",
+    "jose": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.175.0"
+  }
+}

@@ -1,0 +1,5 @@
+BLIZZARD_CLIENT_ID=
+BLIZZARD_CLIENT_SECRET=
+ACCESS_AUD=
+# Local dev only: skip Access JWT verification (never set in production).
+DEV_BYPASS_ACCESS=1
