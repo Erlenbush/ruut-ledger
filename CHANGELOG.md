@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.1] — 2026-12-16
+
+Phase 0 results against the live Forever API (steps 1, 3 and 4).
+
+### Backend
+- **Character poll** stores `surname`; schema comments now reflect verified shapes (no item level in Forever).
+- **Auction schemas** verified: `buyout` on item houses, `unit_price` on commodities, empty houses omit `auctions`.
+
+### Tests
+- **Fixture tests** against the real profile, auction index and auction samples.
+
+### Tooling
+- Spike accepts `BLIZZARD_ACCESS_TOKEN` to skip the token exchange.
+
+### Docs
+- `docs/phase0-findings.md` filled in; decisions D-009 (which Alliance house) and D-010 (no item level) added, D-004 updated.
+
 ## [0.1.0] — 2026-12-16
 
 Project scaffold and phase 0 API spike.

@@ -1,0 +1,265 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/quests?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    },
+    "in_progress": [
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/2870?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Against Lord Shalzaru",
+        "id": 2870
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3701?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Smoldering Ruins of Thaurissan",
+        "id": 3701
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/8257?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Blood of Morphaz",
+        "id": 8257
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/580?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Whiskey Slim's Lost Grog",
+        "id": 580
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/89228?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Winter Frontier Fishery",
+        "id": 89228
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3528?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The God Hakkar",
+        "id": 3528
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4492?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Lost!",
+        "id": 4492
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/92069?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Claws That Rend, Tusks that Gore",
+        "id": 92069
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3881?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Expedition Salvation",
+        "id": 3881
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/648?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Rescue OOX-17/TN!",
+        "id": 648
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/2874?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Deliver to MacKinley",
+        "id": 2874
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4504?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Super Sticky",
+        "id": 4504
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4501?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Beware of Pterrordax",
+        "id": 4501
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/735?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Star, the Hand and the Heart",
+        "id": 735
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4243?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Chasing A-Me 01",
+        "id": 4243
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/96609?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "A Taste of Home",
+        "id": 96609
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4135?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Writhing Deep",
+        "id": 4135
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/95261?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "It Takes Guts",
+        "id": 95261
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/2641?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Sprinkle's Secret Ingredient",
+        "id": 2641
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/86746?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Legashi Threat",
+        "id": 86746
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3882?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Roll the Bones",
+        "id": 3882
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/2946?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Seeing What Happens",
+        "id": 2946
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/88917?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Slithering Looters",
+        "id": 88917
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/96773?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Coldbringer's Eye",
+        "id": 96773
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3444?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Stone Circle",
+        "id": 3444
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/87494?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Microcrystal Contamination",
+        "id": 87494
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4496?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Bungle in the Jungle",
+        "id": 4496
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/7070?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Shadowshard Fragments",
+        "id": 7070
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4289?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The Apes of Un'Goro",
+        "id": 4289
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4503?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Shizzle's Flyer",
+        "id": 4503
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/2982?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "The High Wilderness",
+        "id": 2982
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4324?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Yuka Screwspigot",
+        "id": 4324
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/4141?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Muigin and Larion",
+        "id": 4141
+      },
+      {
+        "key": {
+          "href": "https://us.api.blizzard.com/data/wow/quest/3883?namespace=static-1.60.1_70399-forever-us"
+        },
+        "name": "Alien Ecology",
+        "id": 3883
+      }
+    ],
+    "completed": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/quests/completed?namespace=profile-forever-us"
+    }
+  },
+  "ms": 128,
+  "bytes": 5461,
+  "url": "/profile/wow/character/ruut-kit/quests?namespace=profile-forever-us&locale=en_US"
+}

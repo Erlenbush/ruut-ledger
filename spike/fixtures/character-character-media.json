@@ -1,0 +1,40 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/character-media?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    },
+    "assets": [
+      {
+        "key": "main-raw",
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6924/205/9710797-main-raw.png"
+      },
+      {
+        "key": "main-sd-raw",
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6924/205/9710797-main-sd-raw.png"
+      },
+      {
+        "key": "avatar",
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6924/205/9710797-avatar.jpg"
+      },
+      {
+        "key": "avatar-sd",
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6924/205/9710797-avatar-sd.jpg"
+      }
+    ]
+  },
+  "ms": 130,
+  "bytes": 789,
+  "url": "/profile/wow/character/ruut-kit/character-media?namespace=profile-forever-us&locale=en_US"
+}

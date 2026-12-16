@@ -1,0 +1,508 @@
+{
+  "status": 200,
+  "topLevelKeys": [
+    "_links",
+    "auctions",
+    "id",
+    "name",
+    "commodities",
+    "ruleset"
+  ],
+  "listingCount": 33310,
+  "sample": [
+    {
+      "id": 526851267,
+      "item": {
+        "id": 264095
+      },
+      "buyout": 598,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526851781,
+      "item": {
+        "id": 2698
+      },
+      "buyout": 3000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526852289,
+      "item": {
+        "id": 7050
+      },
+      "bid": 2326,
+      "buyout": 2449,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526852501,
+      "item": {
+        "id": 7050
+      },
+      "bid": 2326,
+      "buyout": 2449,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526852711,
+      "item": {
+        "id": 254686
+      },
+      "buyout": 4023,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526852747,
+      "item": {
+        "id": 728,
+        "context": 11
+      },
+      "buyout": 69,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526852792,
+      "item": {
+        "id": 7050
+      },
+      "bid": 2326,
+      "buyout": 2449,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526853298,
+      "item": {
+        "id": 264046
+      },
+      "buyout": 7000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526854382,
+      "item": {
+        "id": 5574
+      },
+      "buyout": 1200,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526855441,
+      "item": {
+        "id": 9402,
+        "context": 1
+      },
+      "buyout": 37900,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526856052,
+      "item": {
+        "id": 18782,
+        "context": 1
+      },
+      "buyout": 7990,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526857492,
+      "item": {
+        "id": 17709,
+        "context": 11
+      },
+      "buyout": 50000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526859353,
+      "item": {
+        "id": 7495,
+        "bonus_lists": [
+          12731
+        ]
+      },
+      "buyout": 49000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526859459,
+      "item": {
+        "id": 260825
+      },
+      "buyout": 119999,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526859628,
+      "item": {
+        "id": 260825
+      },
+      "buyout": 119999,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526861776,
+      "item": {
+        "id": 8144
+      },
+      "buyout": 30000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526862911,
+      "item": {
+        "id": 264087
+      },
+      "buyout": 149,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526863419,
+      "item": {
+        "id": 264074
+      },
+      "buyout": 8000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526864216,
+      "item": {
+        "id": 264089
+      },
+      "buyout": 12290,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526867218,
+      "item": {
+        "id": 1465
+      },
+      "buyout": 10000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526867603,
+      "item": {
+        "id": 251526
+      },
+      "buyout": 109999,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526868585,
+      "item": {
+        "id": 9971,
+        "bonus_lists": [
+          12729
+        ]
+      },
+      "buyout": 14999,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526869980,
+      "item": {
+        "id": 4063
+      },
+      "buyout": 12000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526870577,
+      "item": {
+        "id": 4063
+      },
+      "buyout": 12000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526872172,
+      "item": {
+        "id": 11903
+      },
+      "buyout": 19000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526874666,
+      "item": {
+        "id": 11166
+      },
+      "buyout": 5044,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526879390,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526879602,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526879745,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526879896,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526880022,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526880153,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526880252,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526880395,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526880543,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526880969,
+      "item": {
+        "id": 5762
+      },
+      "buyout": 520,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526881320,
+      "item": {
+        "id": 2977
+      },
+      "buyout": 1800,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526883069,
+      "item": {
+        "id": 1917
+      },
+      "buyout": 3989,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526883721,
+      "item": {
+        "id": 3039
+      },
+      "buyout": 1910,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526884869,
+      "item": {
+        "id": 4663
+      },
+      "buyout": 396,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526886004,
+      "item": {
+        "id": 4238
+      },
+      "buyout": 215,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526886133,
+      "item": {
+        "id": 7005,
+        "context": 14
+      },
+      "buyout": 98,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526887039,
+      "item": {
+        "id": 4238
+      },
+      "buyout": 215,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526888663,
+      "item": {
+        "id": 2018
+      },
+      "buyout": 4850,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526892810,
+      "item": {
+        "id": 252795,
+        "context": 1,
+        "modifiers": [
+          {
+            "type": 28,
+            "value": 5254
+          }
+        ]
+      },
+      "buyout": 2400,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526894365,
+      "item": {
+        "id": 3040
+      },
+      "buyout": 950,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526896319,
+      "item": {
+        "id": 3313,
+        "context": 1,
+        "modifiers": [
+          {
+            "type": 28,
+            "value": 5254
+          }
+        ]
+      },
+      "buyout": 5490,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526902129,
+      "item": {
+        "id": 7481,
+        "context": 1,
+        "bonus_lists": [
+          12734
+        ],
+        "modifiers": [
+          {
+            "type": 28,
+            "value": 6326
+          }
+        ]
+      },
+      "buyout": 9890,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526903133,
+      "item": {
+        "id": 7471,
+        "bonus_lists": [
+          12747
+        ]
+      },
+      "buyout": 10000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526904705,
+      "item": {
+        "id": 9290,
+        "bonus_lists": [
+          12741
+        ]
+      },
+      "buyout": 10000,
+      "quantity": 1,
+      "time_left": "SHORT"
+    }
+  ]
+}

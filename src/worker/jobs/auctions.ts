@@ -19,13 +19,14 @@ export interface AuctionJob {
   hour: number; // epoch seconds truncated to the hour the fan-out ran
 }
 
-// UNVERIFIED shape (retail auction-index style) until phase 0 fixtures exist.
-const HouseIndex = z.looseObject({
+// Verified: spike/fixtures/auctions-index.json (2026-12-16).
+export const HouseIndex = z.looseObject({
   auctions: z.array(z.looseObject({ id: z.number(), name: z.string() })),
 });
 
-// Per-listing fields: retail uses `buyout` for items and `unit_price` for
-// commodities. Accept both; confirm in phase 0.
+// Per-listing fields, verified against phase 0 samples: item houses use
+// `buyout` (stack total), commodities use `unit_price`. No `bid` seen.
+// An empty house omits the `auctions` key entirely (house 112).
 const Listing = z.looseObject({
   item: z.looseObject({ id: z.number() }),
   quantity: z.number(),

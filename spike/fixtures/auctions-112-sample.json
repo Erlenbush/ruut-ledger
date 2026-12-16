@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "topLevelKeys": [
+    "_links",
+    "id",
+    "name",
+    "commodities",
+    "ruleset"
+  ],
+  "listingCount": 0,
+  "sample": []
+}

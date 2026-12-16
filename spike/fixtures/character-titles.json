@@ -1,0 +1,22 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/titles?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    }
+  },
+  "ms": 98,
+  "bytes": 305,
+  "url": "/profile/wow/character/ruut-kit/titles?namespace=profile-forever-us&locale=en_US"
+}

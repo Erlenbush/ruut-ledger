@@ -1,0 +1,3561 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/achievements?namespace=profile-forever-us"
+      }
+    },
+    "total_quantity": 9,
+    "total_points": 0,
+    "achievements": [
+      {
+        "id": 62000,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62000?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Novice Priest",
+          "id": 62000
+        },
+        "criteria": {
+          "id": 221479,
+          "is_completed": true
+        },
+        "completed_timestamp": 1795241820000
+      },
+      {
+        "id": 62001,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62001?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Experienced Priest",
+          "id": 62001
+        },
+        "criteria": {
+          "id": 221481,
+          "is_completed": true
+        },
+        "completed_timestamp": 1796759880000
+      },
+      {
+        "id": 62012,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62012?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Journeyman Alchemist",
+          "id": 62012
+        },
+        "criteria": {
+          "id": 221503,
+          "is_completed": true,
+          "child_criteria": [
+            {
+              "id": 221504,
+              "amount": 300,
+              "is_completed": true
+            }
+          ]
+        },
+        "completed_timestamp": 1795344780000
+      },
+      {
+        "id": 62013,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62013?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Expert Alchemist",
+          "id": 62013
+        },
+        "criteria": {
+          "id": 221505,
+          "is_completed": true,
+          "child_criteria": [
+            {
+              "id": 221506,
+              "amount": 300,
+              "is_completed": true
+            }
+          ]
+        },
+        "completed_timestamp": 1796000400000
+      },
+      {
+        "id": 62014,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62014?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Artisan Alchemist",
+          "id": 62014
+        },
+        "criteria": {
+          "id": 221507,
+          "is_completed": true,
+          "child_criteria": [
+            {
+              "id": 221508,
+              "amount": 300,
+              "is_completed": true
+            }
+          ]
+        },
+        "completed_timestamp": 1796164800000
+      },
+      {
+        "id": 62018,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62018?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Journeyman Enchanter",
+          "id": 62018
+        },
+        "criteria": {
+          "id": 221515,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 221516,
+              "amount": 20,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 62019,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62019?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Expert Enchanter",
+          "id": 62019
+        },
+        "criteria": {
+          "id": 221517,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 221518,
+              "amount": 20,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 62020,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62020?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Artisan Enchanter",
+          "id": 62020
+        },
+        "criteria": {
+          "id": 221519,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 221520,
+              "amount": 20,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 62028,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62028?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Journeyman Tailor",
+          "id": 62028
+        },
+        "criteria": {
+          "id": 221533,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 221534,
+              "amount": 1,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 62029,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62029?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Expert Tailor",
+          "id": 62029
+        },
+        "criteria": {
+          "id": 221535,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 221536,
+              "amount": 1,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 62030,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62030?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Artisan Tailor",
+          "id": 62030
+        },
+        "criteria": {
+          "id": 221537,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 221538,
+              "amount": 1,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 62031,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62031?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Novice Spelunker",
+          "id": 62031
+        },
+        "criteria": {
+          "id": 230759,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 230766,
+              "is_completed": false
+            },
+            {
+              "id": 230760,
+              "is_completed": false
+            },
+            {
+              "id": 230763,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 230762,
+              "is_completed": false
+            },
+            {
+              "id": 231426,
+              "is_completed": false
+            },
+            {
+              "id": 230761,
+              "amount": 2,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 62032,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62032?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Experienced Spelunker",
+          "id": 62032
+        },
+        "criteria": {
+          "id": 230767,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 230769,
+              "amount": 3,
+              "is_completed": true
+            },
+            {
+              "id": 230771,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 230772,
+              "amount": 3,
+              "is_completed": true
+            },
+            {
+              "id": 230770,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 230774,
+              "is_completed": false
+            },
+            {
+              "id": 230775,
+              "is_completed": false
+            },
+            {
+              "id": 230776,
+              "is_completed": false
+            },
+            {
+              "id": 230777,
+              "amount": 3,
+              "is_completed": true
+            },
+            {
+              "id": 230773,
+              "is_completed": false
+            },
+            {
+              "id": 230778,
+              "amount": 2,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 62033,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62033?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Master Spelunker",
+          "id": 62033
+        },
+        "criteria": {
+          "id": 230779,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 230780,
+              "is_completed": false
+            },
+            {
+              "id": 230781,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 230782,
+              "amount": 3,
+              "is_completed": true
+            },
+            {
+              "id": 230783,
+              "is_completed": false
+            },
+            {
+              "id": 230784,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 230785,
+              "is_completed": false
+            },
+            {
+              "id": 230786,
+              "is_completed": false
+            },
+            {
+              "id": 230796,
+              "is_completed": false
+            },
+            {
+              "id": 230787,
+              "is_completed": false
+            },
+            {
+              "id": 230788,
+              "is_completed": false
+            },
+            {
+              "id": 230789,
+              "is_completed": false
+            },
+            {
+              "id": 230790,
+              "is_completed": false
+            },
+            {
+              "id": 230791,
+              "is_completed": false
+            },
+            {
+              "id": 230792,
+              "is_completed": false
+            },
+            {
+              "id": 230793,
+              "is_completed": false
+            },
+            {
+              "id": 230794,
+              "is_completed": false
+            },
+            {
+              "id": 230795,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 62353,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62353?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Eastern Kingdoms",
+          "id": 62353
+        },
+        "criteria": {
+          "id": 223429,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 223430,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223431,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223432,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223433,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223434,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223435,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223436,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223437,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223438,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223452,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 223439,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223440,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223441,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223442,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223451,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 223443,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223444,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223445,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223446,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223447,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223448,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223449,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223450,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 62354,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62354?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Riverglades",
+          "id": 62354
+        },
+        "criteria": {
+          "id": 232119,
+          "is_completed": true,
+          "child_criteria": [
+            {
+              "id": 232120,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232121,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232122,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232123,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232124,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232125,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232126,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232127,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232128,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232129,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232130,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 232131,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        },
+        "completed_timestamp": 1797296984000
+      },
+      {
+        "id": 62355,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62355?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Kalimdor",
+          "id": 62355
+        },
+        "criteria": {
+          "id": 223453,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 223454,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223455,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223456,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223457,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 223458,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223459,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223460,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223461,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223462,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223463,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223472,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223464,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 232149,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223465,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223466,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223467,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223468,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 223469,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223470,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 223471,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 627,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/627?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Dun Morogh",
+          "id": 627
+        },
+        "criteria": {
+          "id": 126372,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 126373,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126374,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126375,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126376,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126377,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126378,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126379,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126380,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126381,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126382,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126383,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126384,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126385,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126386,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126387,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126388,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126389,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126390,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 750,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/750?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore The Barrens",
+          "id": 750
+        },
+        "criteria": {
+          "id": 124142,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 124143,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124144,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124145,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124146,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124147,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124148,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124149,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124150,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124151,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124152,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124153,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124154,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124155,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124156,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124157,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124158,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124159,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124160,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124161,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124162,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124163,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124164,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124165,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124166,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124167,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 760,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/760?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Alterac Mountains",
+          "id": 760
+        },
+        "criteria": {
+          "id": 121233,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 121240,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121243,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121236,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121238,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121244,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121245,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121247,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121234,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121241,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121235,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121246,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121242,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121248,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121237,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121239,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 761,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/761?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Arathi Highlands",
+          "id": 761
+        },
+        "criteria": {
+          "id": 127332,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 127333,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127334,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127335,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127336,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127337,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127338,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127339,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127340,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127341,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127342,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127343,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127344,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127345,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127346,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127347,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127348,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 765,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/765?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Badlands",
+          "id": 765
+        },
+        "criteria": {
+          "id": 127635,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 127636,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127637,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127638,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127639,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127640,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127641,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127642,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127643,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127644,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127645,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127646,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127647,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127648,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127649,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 766,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/766?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Blasted Lands",
+          "id": 766
+        },
+        "criteria": {
+          "id": 125312,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 125313,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125314,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125315,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125316,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125317,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125318,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125319,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125320,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125321,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 768,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/768?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Tirisfal Glades",
+          "id": 768
+        },
+        "criteria": {
+          "id": 125988,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 125989,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125990,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125991,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125992,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125993,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125994,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125995,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125996,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125997,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125998,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125999,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126000,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126001,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126002,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126003,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126004,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 769,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/769?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Silverpine Forest",
+          "id": 769
+        },
+        "criteria": {
+          "id": 126298,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 126299,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126300,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126301,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126302,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126303,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126304,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126305,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126306,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126307,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126308,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126309,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126310,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126311,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126312,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126313,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 772,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/772?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Hillsbrad Foothills",
+          "id": 772
+        },
+        "criteria": {
+          "id": 121989,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 121990,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121991,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121992,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121993,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121994,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121995,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121996,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121997,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121998,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121999,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 122000,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 122001,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 773,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/773?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore The Hinterlands",
+          "id": 773
+        },
+        "criteria": {
+          "id": 126314,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 126315,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126316,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126317,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126318,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126319,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126320,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126321,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126322,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126323,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126324,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126325,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126326,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126327,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126328,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 776,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/776?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Elwynn Forest",
+          "id": 776
+        },
+        "criteria": {
+          "id": 123351,
+          "is_completed": true,
+          "child_criteria": [
+            {
+              "id": 123352,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123353,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123354,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123355,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123356,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123357,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123358,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123359,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123360,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123361,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123362,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123363,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        },
+        "completed_timestamp": 1794298850000
+      },
+      {
+        "id": 777,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/777?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Deadwind Pass",
+          "id": 777
+        },
+        "criteria": {
+          "id": 127901,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 127902,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127903,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127904,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 778,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/778?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Duskwood",
+          "id": 778
+        },
+        "criteria": {
+          "id": 123364,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 123365,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123366,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123367,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123368,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123369,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123370,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123371,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123372,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123373,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123374,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123375,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123376,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123377,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 779,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/779?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Loch Modan",
+          "id": 779
+        },
+        "criteria": {
+          "id": 123102,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 123103,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123104,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123105,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123106,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123107,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123108,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123109,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123110,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123111,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123112,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123113,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 780,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/780?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Redridge Mountains",
+          "id": 780
+        },
+        "criteria": {
+          "id": 124738,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 124739,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124740,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124741,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124742,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124743,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124744,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124745,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124746,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124747,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124748,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 124749,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 781,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/781?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Stranglethorn Vale",
+          "id": 781
+        },
+        "criteria": {
+          "id": 123710,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 123711,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123712,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123713,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123714,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123715,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123716,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123717,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123718,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123719,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123720,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123721,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123722,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123723,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123724,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123725,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123726,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123727,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123728,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123729,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123730,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123731,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123732,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123733,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123734,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123735,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123736,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123737,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 782,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/782?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Swamp of Sorrows",
+          "id": 782
+        },
+        "criteria": {
+          "id": 123738,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 123739,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123740,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123741,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123742,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123743,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123744,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123745,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123746,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123747,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123748,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123749,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 802,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/802?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Westfall",
+          "id": 802
+        },
+        "criteria": {
+          "id": 126395,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 126396,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126397,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126398,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126399,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126400,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126401,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126402,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126403,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126404,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126405,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126406,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126407,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126408,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126409,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 841,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/841?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Wetlands",
+          "id": 841
+        },
+        "criteria": {
+          "id": 126140,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 126141,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126142,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126143,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126144,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126145,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126146,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126147,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126148,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126149,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126150,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126151,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126152,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126153,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126154,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126155,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 842,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/842?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Teldrassil",
+          "id": 842
+        },
+        "criteria": {
+          "id": 124236,
+          "is_completed": true,
+          "child_criteria": [
+            {
+              "id": 124237,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124238,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124239,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124240,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124241,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124242,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124243,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124244,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124245,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124246,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 124247,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        },
+        "completed_timestamp": 1794139006000
+      },
+      {
+        "id": 844,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/844?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Darkshore",
+          "id": 844
+        },
+        "criteria": {
+          "id": 127706,
+          "is_completed": true,
+          "child_criteria": [
+            {
+              "id": 127707,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127708,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127709,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127710,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127711,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127712,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127713,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127714,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127715,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        },
+        "completed_timestamp": 1794863393000
+      },
+      {
+        "id": 845,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/845?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Ashenvale",
+          "id": 845
+        },
+        "criteria": {
+          "id": 126972,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 126973,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126974,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126975,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126976,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126977,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126978,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126979,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126980,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126981,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126982,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126983,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126984,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126985,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126986,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126987,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126988,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126989,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126990,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 846,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/846?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Thousand Needles",
+          "id": 846
+        },
+        "criteria": {
+          "id": 126991,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 126992,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126993,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126994,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126995,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126996,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126997,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 126998,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 126999,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127000,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 847,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/847?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Stonetalon Mountains",
+          "id": 847
+        },
+        "criteria": {
+          "id": 127488,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 127489,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127490,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127491,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127492,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127493,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127494,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127495,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127496,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127497,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127498,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127499,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 848,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/848?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Desolace",
+          "id": 848
+        },
+        "criteria": {
+          "id": 127001,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 127002,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127003,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127004,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127005,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127006,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127007,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127008,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127009,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127010,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127011,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127012,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127013,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127014,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127015,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127016,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 849,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/849?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Feralas",
+          "id": 849
+        },
+        "criteria": {
+          "id": 127552,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 127553,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127554,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127555,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127556,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127557,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127558,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127559,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127560,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127561,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127562,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127563,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127564,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127565,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127566,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127567,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127568,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 850,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/850?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Dustwallow Marsh",
+          "id": 850
+        },
+        "criteria": {
+          "id": 127353,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 127354,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127355,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127356,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127357,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127358,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127359,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127360,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 851,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/851?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Tanaris",
+          "id": 851
+        },
+        "criteria": {
+          "id": 123940,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 123941,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123942,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123943,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123944,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123945,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123946,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123947,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123948,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123949,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123950,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123951,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123952,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123953,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123954,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123955,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123956,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123957,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123958,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 123959,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 123960,
+              "amount": 1,
+              "is_completed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": 852,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/852?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Azshara",
+          "id": 852
+        },
+        "criteria": {
+          "id": 127905,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 127906,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127907,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127908,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127909,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127910,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127911,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127912,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127913,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127914,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127915,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127916,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127917,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127918,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127919,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127920,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127921,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127922,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 127923,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 127924,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 853,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/853?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Felwood",
+          "id": 853
+        },
+        "criteria": {
+          "id": 125345,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 125346,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125347,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125348,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125349,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125350,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125351,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125352,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125353,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125354,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125355,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 125356,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 125357,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      },
+      {
+        "id": 854,
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/854?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Un'Goro Crater",
+          "id": 854
+        },
+        "criteria": {
+          "id": 121720,
+          "is_completed": false,
+          "child_criteria": [
+            {
+              "id": 121721,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121722,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121723,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121724,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121725,
+              "amount": 0,
+              "is_completed": false
+            },
+            {
+              "id": 121726,
+              "amount": 1,
+              "is_completed": true
+            },
+            {
+              "id": 121727,
+              "amount": 0,
+              "is_completed": false
+            }
+          ]
+        }
+      }
+    ],
+    "category_progress": [
+      {
+        "category": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement-category/15596?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Adventure",
+          "id": 15596
+        },
+        "quantity": 4,
+        "points": 0
+      },
+      {
+        "category": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement-category/15568?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Classes",
+          "id": 15568
+        },
+        "quantity": 2,
+        "points": 0
+      },
+      {
+        "category": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement-category/14777?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Eastern Kingdoms",
+          "id": 14777
+        },
+        "quantity": 2,
+        "points": 0
+      },
+      {
+        "category": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement-category/14778?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Kalimdor",
+          "id": 14778
+        },
+        "quantity": 2,
+        "points": 0
+      },
+      {
+        "category": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement-category/15587?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Alchemy",
+          "id": 15587
+        },
+        "quantity": 3,
+        "points": 0
+      },
+      {
+        "category": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement-category/15586?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Tradeskills",
+          "id": 15586
+        },
+        "quantity": 3,
+        "points": 0
+      },
+      {
+        "category": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement-category/15581?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Priest",
+          "id": 15581
+        },
+        "quantity": 2,
+        "points": 0
+      }
+    ],
+    "recent_events": [
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62354?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Riverglades",
+          "id": 62354
+        },
+        "timestamp": 1797296984000
+      },
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62001?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Experienced Priest",
+          "id": 62001
+        },
+        "timestamp": 1796759880000
+      },
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62014?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Artisan Alchemist",
+          "id": 62014
+        },
+        "timestamp": 1796164800000
+      },
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62013?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Expert Alchemist",
+          "id": 62013
+        },
+        "timestamp": 1796000400000
+      },
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62012?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Journeyman Alchemist",
+          "id": 62012
+        },
+        "timestamp": 1795344780000
+      },
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/62000?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Novice Priest",
+          "id": 62000
+        },
+        "timestamp": 1795241820000
+      },
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/844?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Darkshore",
+          "id": 844
+        },
+        "timestamp": 1794863393000
+      },
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/776?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Elwynn Forest",
+          "id": 776
+        },
+        "timestamp": 1794298850000
+      },
+      {
+        "achievement": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/achievement/842?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Explore Teldrassil",
+          "id": 842
+        },
+        "timestamp": 1794139006000
+      }
+    ],
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    },
+    "statistics": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/achievements/statistics?namespace=profile-forever-us"
+    }
+  },
+  "ms": 135,
+  "bytes": 39077,
+  "url": "/profile/wow/character/ruut-kit/achievements?namespace=profile-forever-us&locale=en_US"
+}

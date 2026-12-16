@@ -30,13 +30,15 @@ and `assets.run_worker_first` (the last three are security controls here).
 *Reopen:* when `cf` leaves beta and `cf migrate` carries every binding and
 setting; diff the generated config against `wrangler.jsonc` before switching.
 
-## D-004 Phase 2 needs a recipes data source the brief doesn't define — open
+## D-004 Phase 2 needs a recipes data source the brief doesn't define — partly resolved
 "Tracked items" include reagents and outputs of Ruut's known recipes, and the
 profit table needs reagent quantities, but the data model has no recipe tables
 and no source is named. Candidates: `/professions` (known recipe ids, if
 Forever returns them) + `/data/wow/recipe/{id}` (reagents, if it exists for
 Forever), or the same DB2 export considered for item metadata.
-*Decide:* after phase 0 fixtures show what `/professions` returns.
+*Update 2026-12-16:* `/professions` returns `known_recipes[]` (ids + names),
+e.g. 47 Alchemy recipes. Still open: whether `/data/wow/recipe/{id}` returns
+reagents for Forever.
 
 ## D-005 Access JWT check covers assets, service token limited in-Worker — 2026-12-16
 `assets.run_worker_first: true` so the JWT check runs before the SPA is served,
@@ -66,3 +68,18 @@ tracked items across 5 Alliance houses: 300 × 5 × 720 ≈ 1.1M rows/month
 (~13M/year). Still far inside D1 Paid (50M rows written/month, 10 GB).
 Consider pricing only the houses Ruut actually uses, and a daily rollup after
 90 days, once real numbers exist.
+
+## D-009 Which Alliance auction house is Ruut's — open
+Phase 0: all five Alliance houses (110, 111, 112, 119, 123) are named
+"Alliance Auction House"; house detail adds no distinguishing field. 112 is
+empty; 110/111 are ~3–4× busier than 119/123.
+For now the fan-out prices every matching house (4 non-empty). This also
+multiplies `price_hourly` rows (D-008).
+*Decide:* compare an in-game AH price for a few items against each house's
+`price_hourly`, then pin the house id(s) with a `AUCTION_HOUSE_IDS` var.
+
+## D-010 Item level isn't in the Forever API — 2026-12-16
+Neither the summary (`average_item_level`) nor equipped items (`level`) carry
+item level, and `/data/wow/item/{id}` 404s for ~39% of Ruut's gear.
+`char_snapshots.avg_item_level` stays NULL until an item-level source exists.
+The phase 1 "level/item-level timeline" becomes level only until then.

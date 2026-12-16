@@ -1,0 +1,460 @@
+{
+  "status": 200,
+  "topLevelKeys": [
+    "_links",
+    "auctions"
+  ],
+  "listingCount": 32106,
+  "sample": [
+    {
+      "id": 526852436,
+      "item": {
+        "id": 13453
+      },
+      "quantity": 3,
+      "unit_price": 24755,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526855538,
+      "item": {
+        "id": 4338
+      },
+      "quantity": 3,
+      "unit_price": 792,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526856022,
+      "item": {
+        "id": 4603
+      },
+      "quantity": 24,
+      "unit_price": 110,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526857010,
+      "item": {
+        "id": 3859
+      },
+      "quantity": 13,
+      "unit_price": 1015,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526858067,
+      "item": {
+        "id": 4419
+      },
+      "quantity": 1,
+      "unit_price": 425,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526860264,
+      "item": {
+        "id": 12361
+      },
+      "quantity": 2,
+      "unit_price": 89995,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526861708,
+      "item": {
+        "id": 17194
+      },
+      "quantity": 5,
+      "unit_price": 45,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526863924,
+      "item": {
+        "id": 12435
+      },
+      "quantity": 1,
+      "unit_price": 1880,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526864608,
+      "item": {
+        "id": 250348
+      },
+      "quantity": 2,
+      "unit_price": 21900,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526869327,
+      "item": {
+        "id": 13464
+      },
+      "quantity": 1,
+      "unit_price": 2972,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526869502,
+      "item": {
+        "id": 4603
+      },
+      "quantity": 16,
+      "unit_price": 110,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526870277,
+      "item": {
+        "id": 3358
+      },
+      "quantity": 2,
+      "unit_price": 514,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526870891,
+      "item": {
+        "id": 249274
+      },
+      "quantity": 3,
+      "unit_price": 4373,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526872573,
+      "item": {
+        "id": 18640
+      },
+      "quantity": 1,
+      "unit_price": 554,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526873486,
+      "item": {
+        "id": 13513
+      },
+      "quantity": 3,
+      "unit_price": 300000,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526874430,
+      "item": {
+        "id": 13464
+      },
+      "quantity": 7,
+      "unit_price": 2972,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526875921,
+      "item": {
+        "id": 248823
+      },
+      "quantity": 7,
+      "unit_price": 12200,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526876118,
+      "item": {
+        "id": 3771
+      },
+      "quantity": 3,
+      "unit_price": 90,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526882097,
+      "item": {
+        "id": 8545
+      },
+      "quantity": 5,
+      "unit_price": 600,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526882588,
+      "item": {
+        "id": 2728
+      },
+      "quantity": 1,
+      "unit_price": 560,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526885948,
+      "item": {
+        "id": 279990
+      },
+      "quantity": 2,
+      "unit_price": 20096,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526886637,
+      "item": {
+        "id": 16583
+      },
+      "quantity": 1,
+      "unit_price": 14500,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526886922,
+      "item": {
+        "id": 11040
+      },
+      "quantity": 3,
+      "unit_price": 3775,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526889130,
+      "item": {
+        "id": 3821
+      },
+      "quantity": 5,
+      "unit_price": 599,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526890132,
+      "item": {
+        "id": 13465
+      },
+      "quantity": 12,
+      "unit_price": 2278,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526892417,
+      "item": {
+        "id": 13464
+      },
+      "quantity": 5,
+      "unit_price": 2972,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526892477,
+      "item": {
+        "id": 248691
+      },
+      "quantity": 1,
+      "unit_price": 504,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526892560,
+      "item": {
+        "id": 248820
+      },
+      "quantity": 1,
+      "unit_price": 32099,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526893912,
+      "item": {
+        "id": 249274
+      },
+      "quantity": 3,
+      "unit_price": 4373,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526894127,
+      "item": {
+        "id": 279965
+      },
+      "quantity": 227,
+      "unit_price": 2500,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526894187,
+      "item": {
+        "id": 20404
+      },
+      "quantity": 2,
+      "unit_price": 2499,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526895101,
+      "item": {
+        "id": 3820
+      },
+      "quantity": 7,
+      "unit_price": 290,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526895766,
+      "item": {
+        "id": 17404
+      },
+      "quantity": 1,
+      "unit_price": 439,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526896150,
+      "item": {
+        "id": 5785
+      },
+      "quantity": 3,
+      "unit_price": 1197,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526896470,
+      "item": {
+        "id": 9154
+      },
+      "quantity": 1,
+      "unit_price": 4000,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526896700,
+      "item": {
+        "id": 6308
+      },
+      "quantity": 10,
+      "unit_price": 46,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526896889,
+      "item": {
+        "id": 4096
+      },
+      "quantity": 3,
+      "unit_price": 608,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526897576,
+      "item": {
+        "id": 1288
+      },
+      "quantity": 1,
+      "unit_price": 189,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526899590,
+      "item": {
+        "id": 17406
+      },
+      "quantity": 1,
+      "unit_price": 118,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526900337,
+      "item": {
+        "id": 929
+      },
+      "quantity": 4,
+      "unit_price": 90,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526900974,
+      "item": {
+        "id": 15416
+      },
+      "quantity": 6,
+      "unit_price": 3366,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526901724,
+      "item": {
+        "id": 3665
+      },
+      "quantity": 4,
+      "unit_price": 150,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526902178,
+      "item": {
+        "id": 7068
+      },
+      "quantity": 1,
+      "unit_price": 3000,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526902402,
+      "item": {
+        "id": 929
+      },
+      "quantity": 2,
+      "unit_price": 90,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526903955,
+      "item": {
+        "id": 13464
+      },
+      "quantity": 1,
+      "unit_price": 2900,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526904317,
+      "item": {
+        "id": 765
+      },
+      "quantity": 4,
+      "unit_price": 19,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526905002,
+      "item": {
+        "id": 21071
+      },
+      "quantity": 29,
+      "unit_price": 197,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526907349,
+      "item": {
+        "id": 3729
+      },
+      "quantity": 3,
+      "unit_price": 449,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526907695,
+      "item": {
+        "id": 13465
+      },
+      "quantity": 2,
+      "unit_price": 2278,
+      "time_left": "SHORT"
+    },
+    {
+      "id": 526907790,
+      "item": {
+        "id": 15416
+      },
+      "quantity": 20,
+      "unit_price": 3366,
+      "time_left": "SHORT"
+    }
+  ]
+}

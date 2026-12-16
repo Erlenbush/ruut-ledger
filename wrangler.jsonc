@@ -62,8 +62,9 @@
     "RULESET_ID": "1",
     "FACTION": "ALLIANCE",
     "CHARACTER_SLUGS": "ruut-kit",
-    // Regex on auction-house names selecting the houses to price. UNVERIFIED:
-    // confirm Alliance house naming from the phase 0 index fixture.
+    // Regex on auction-house names selecting the houses to price. Verified:
+    // all 5 Alliance houses are named "Alliance Auction House" (ids 110-112,
+    // 119, 123 on 2026-12-16); which one is Ruut's is still open (D-009).
     "AUCTION_HOUSE_MATCH": "alliance",
     "ACCESS_TEAM_DOMAIN": "https://REPLACE.cloudflareaccess.com"
   }

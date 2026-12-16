@@ -14,6 +14,8 @@ function required(name) {
 }
 
 export async function clientToken() {
+  // Optional: a pre-issued client-credentials token (24 h) skips the exchange.
+  if (process.env.BLIZZARD_ACCESS_TOKEN) return process.env.BLIZZARD_ACCESS_TOKEN;
   const basic = Buffer.from(`${required("BLIZZARD_CLIENT_ID")}:${required("BLIZZARD_CLIENT_SECRET")}`).toString("base64");
   const res = await fetch("https://oauth.battle.net/token", {
     method: "POST",

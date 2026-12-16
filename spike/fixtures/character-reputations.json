@@ -1,0 +1,248 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/reputations?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    },
+    "reputations": [
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/47?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Ironforge",
+          "id": 47
+        },
+        "standing": {
+          "raw": 12142,
+          "value": 3142,
+          "max": 12000,
+          "tier": 5,
+          "name": "Honored"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/577?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Everlook",
+          "id": 577
+        },
+        "standing": {
+          "raw": 5868,
+          "value": 2868,
+          "max": 6000,
+          "tier": 4,
+          "name": "Friendly"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/87?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Bloodsail Buccaneers",
+          "id": 87
+        },
+        "standing": {
+          "raw": -20500,
+          "value": 21500,
+          "max": 36000,
+          "tier": 0,
+          "name": "Hated"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/470?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Ratchet",
+          "id": 470
+        },
+        "standing": {
+          "raw": 5918,
+          "value": 2918,
+          "max": 6000,
+          "tier": 4,
+          "name": "Friendly"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/69?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Darnassus",
+          "id": 69
+        },
+        "standing": {
+          "raw": 16246,
+          "value": 7246,
+          "max": 12000,
+          "tier": 5,
+          "name": "Honored"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/72?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Stormwind",
+          "id": 72
+        },
+        "standing": {
+          "raw": 14618,
+          "value": 5618,
+          "max": 12000,
+          "tier": 5,
+          "name": "Honored"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/21?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Booty Bay",
+          "id": 21
+        },
+        "standing": {
+          "raw": 7653,
+          "value": 4653,
+          "max": 6000,
+          "tier": 4,
+          "name": "Friendly"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/54?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Gnomeregan Exiles",
+          "id": 54
+        },
+        "standing": {
+          "raw": 11202,
+          "value": 2202,
+          "max": 12000,
+          "tier": 5,
+          "name": "Honored"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2586?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Azeroth Commerce Authority",
+          "id": 2586
+        },
+        "standing": {
+          "raw": 2000,
+          "value": 2000,
+          "max": 3000,
+          "tier": 3,
+          "name": "Neutral"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/529?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Argent Dawn",
+          "id": 529
+        },
+        "standing": {
+          "raw": 700,
+          "value": 700,
+          "max": 3000,
+          "tier": 3,
+          "name": "Neutral"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/369?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Gadgetzan",
+          "id": 369
+        },
+        "standing": {
+          "raw": 7700,
+          "value": 4700,
+          "max": 6000,
+          "tier": 4,
+          "name": "Friendly"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2826?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Brotherhood of the Horse",
+          "id": 2826
+        },
+        "standing": {
+          "raw": 6756,
+          "value": 3756,
+          "max": 6000,
+          "tier": 4,
+          "name": "Friendly"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2740?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Kirin Tor",
+          "id": 2740
+        },
+        "standing": {
+          "raw": 2821,
+          "value": 2821,
+          "max": 3000,
+          "tier": 3,
+          "name": "Neutral"
+        }
+      },
+      {
+        "faction": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2827?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Powderfuse",
+          "id": 2827
+        },
+        "standing": {
+          "raw": 6943,
+          "value": 3943,
+          "max": 6000,
+          "tier": 4,
+          "name": "Friendly"
+        }
+      }
+    ]
+  },
+  "ms": 135,
+  "bytes": 3663,
+  "url": "/profile/wow/character/ruut-kit/reputations?namespace=profile-forever-us&locale=en_US"
+}

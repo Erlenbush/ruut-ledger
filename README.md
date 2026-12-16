@@ -1,6 +1,6 @@
-# Ruut Ledger — v0.1.0
+# Ruut Ledger — v0.1.1
 
-**Current version:** 0.1.0 (scaffold + phase 0 spike)
+**Current version:** 0.1.1 (phase 0: API spike results)
 
 Private, single-user web app for **Ruut Kit** (WoW: Forever, US, ruleset 1 PvP, Alliance):
 character history, Alliance auction prices, profession profit, a gold ledger and
@@ -16,7 +16,7 @@ queue consumer), D1 for history, R2 for raw snapshots, behind Cloudflare Access.
 
 | Phase | State |
 |---|---|
-| 0 — API spike | Scripts ready in `spike/`; **needs your Blizzard API client to run** |
+| 0 — API spike | Steps 1, 3, 4 done (`docs/phase0-findings.md`); step 2 (OAuth gold) must run on your PC |
 | 1 — Character dashboard | Skeleton: profile snapshot-on-change poller, status panel, tab shell |
 | 2 — AH + profession profit | Skeleton: house fan-out via Queues, streaming aggregation into `price_hourly` |
 | 3 — Addon + gold | Not started (`/api/ingest` returns 501) |

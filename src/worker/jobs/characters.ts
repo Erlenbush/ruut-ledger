@@ -8,13 +8,15 @@ import { BlizzardClient, recordEndpoint, sha256Hex } from "../blizzard";
  * changes. Sub-endpoint diffing (equipment, reputations, professions, quests)
  * is phase 1 and is written against the phase-0 fixtures, not guessed shapes.
  *
- * Field names below follow retail's profile schema and are UNVERIFIED for
- * Forever until phase 0; every field is optional so a shape change degrades
- * instead of failing the poll.
+ * Shape verified against spike/fixtures/character-summary.json (2026-12-16).
+ * Forever returns NO average/equipped item level; avg_item_level stays NULL
+ * until phase 1 computes it from item metadata (docs/phase0-findings.md).
+ * Fields stay optional so a later shape change degrades instead of failing.
  */
-const ProfileSummary = z.looseObject({
+export const ProfileSummary = z.looseObject({
   id: z.number(),
   name: z.string(),
+  surname: z.string().optional(),
   level: z.number().optional(),
   average_item_level: z.number().optional(),
   equipped_item_level: z.number().optional(),
@@ -57,11 +59,11 @@ async function pollCharacter(env: Env, api: BlizzardClient, slug: string): Promi
     .first<{ payload_hash: string }>();
 
   await env.DB.prepare(
-    `INSERT INTO characters (id, slug, name, ruleset_id, faction, class, race, first_seen, updated_at)
-     VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?8)
-     ON CONFLICT(id) DO UPDATE SET slug = ?2, name = ?3, faction = ?5, class = ?6, race = ?7, updated_at = ?8`,
+    `INSERT INTO characters (id, slug, name, surname, ruleset_id, faction, class, race, first_seen, updated_at)
+     VALUES (?1, ?2, ?3, ?9, ?4, ?5, ?6, ?7, ?8, ?8)
+     ON CONFLICT(id) DO UPDATE SET slug = ?2, name = ?3, surname = ?9, faction = ?5, class = ?6, race = ?7, updated_at = ?8`,
   )
-    .bind(p.id, slug, p.name, Number(env.RULESET_ID), p.faction?.type ?? env.FACTION, p.character_class?.name ?? null, p.race?.name ?? null, now)
+    .bind(p.id, slug, p.name, Number(env.RULESET_ID), p.faction?.type ?? env.FACTION, p.character_class?.name ?? null, p.race?.name ?? null, now, p.surname ?? null)
     .run();
 
   if (last?.payload_hash === hash) return;

@@ -1,0 +1,514 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/specializations?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    },
+    "specialization_groups": [
+      {
+        "is_active": true,
+        "specializations": [
+          {
+            "specialization": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/playable-specialization/613?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Discipline",
+              "id": 613
+            },
+            "talents": [
+              {
+                "talent": {
+                  "name": "Twin Disciplines",
+                  "id": 135379
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Twin Disciplines",
+                    "id": 1225132
+                  },
+                  "description": "Increases the damage and healing of your instant cast spells by 5%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 5
+              }
+            ],
+            "specialization_name": "Discipline",
+            "spent_points": 5
+          },
+          {
+            "specialization": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/playable-specialization/78?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Shadow Magic",
+              "id": 78
+            },
+            "talents": [
+              {
+                "talent": {
+                  "name": "Shadow Focus",
+                  "id": 142597
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Shadow Focus",
+                    "id": 15260
+                  },
+                  "description": "Improves your chance to hit with Shadow spells by 5%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 5
+              },
+              {
+                "talent": {
+                  "name": "Spirit Tap",
+                  "id": 135363
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Spirit Tap",
+                    "id": 15270
+                  },
+                  "description": "Gives you a 100% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 5
+              },
+              {
+                "talent": {
+                  "name": "Improved Mind Blast",
+                  "id": 135361
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Improved Mind Blast",
+                    "id": 15273
+                  },
+                  "description": "Reduces the cooldown of your Mind Blast spell by 2 sec.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 4
+              },
+              {
+                "talent": {
+                  "name": "Improved Shadow Word: Pain",
+                  "id": 135360
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Improved Shadow Word: Pain",
+                    "id": 15275
+                  },
+                  "description": "Increases the duration of your Shadow Word: Pain spell by 6 sec.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 2
+              },
+              {
+                "talent": {
+                  "name": "Shadow Reach",
+                  "id": 135359
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Shadow Reach",
+                    "id": 17322
+                  },
+                  "description": "Increases the range of your offensive Shadow spells by 20%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 2
+              },
+              {
+                "talent": {
+                  "name": "Mind Flay",
+                  "id": 135356
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Mind Flay",
+                    "id": 15407
+                  },
+                  "description": "Assault the target's mind with Shadow energy, causing 190 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
+                  "cast_time": "Channeled",
+                  "power_cost": "45 Mana",
+                  "range": "20 yd range"
+                },
+                "talent_rank": 1
+              },
+              {
+                "talent": {
+                  "name": "Improved Mind Flay",
+                  "id": 135355
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Improved Mind Flay",
+                    "id": 1225139
+                  },
+                  "description": "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 2
+              },
+              {
+                "talent": {
+                  "name": "Dark Inspiration",
+                  "id": 135353
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Dark Inspiration",
+                    "id": 1326159
+                  },
+                  "description": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 5
+              },
+              {
+                "talent": {
+                  "name": "Vampiric Embrace",
+                  "id": 135350
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Vampiric Embrace",
+                    "id": 15286
+                  },
+                  "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
+                  "cast_time": "Instant",
+                  "power_cost": "40 Mana",
+                  "range": "30 yd range",
+                  "cooldown": "30 sec cooldown"
+                },
+                "talent_rank": 1
+              },
+              {
+                "talent": {
+                  "name": "Shadow Weaving",
+                  "id": 135351
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Shadow Weaving",
+                    "id": 15257
+                  },
+                  "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 3
+              },
+              {
+                "talent": {
+                  "name": "Devouring Contagion",
+                  "id": 135349
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Devouring Contagion",
+                    "id": 1309950
+                  },
+                  "description": "Reduces the mana cost of your Devouring Plague by 50%.\r\n\r\nTargets that die while Devouring Plague is active spreads it, jumping to 2 nearby enemies within 10 yds for the remaining duration.\r\n",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 2
+              },
+              {
+                "talent": {
+                  "name": "Darkness",
+                  "id": 135348
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Darkness",
+                    "id": 15259
+                  },
+                  "description": "Increases your Shadow damage done by 8%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 4
+              },
+              {
+                "talent": {
+                  "name": "Shadowform",
+                  "id": 135347
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Shadowform",
+                    "id": 15473
+                  },
+                  "description": "Assume Shadowform, increasing your Shadow damage by 10%, reducing the Mana cost of all Shadow spells by 50%, increasing the critical strike damage bonus of your Shadow spells by 100%, and reducing Physical damage taken by you by 15%. However, you may not cast healing spells while in this form.",
+                  "cast_time": "Instant",
+                  "power_cost": "476 Mana",
+                  "cooldown": "1.5 sec cooldown"
+                },
+                "talent_rank": 1
+              }
+            ],
+            "specialization_name": "Shadow Magic",
+            "spent_points": 37
+          }
+        ]
+      },
+      {
+        "is_active": false,
+        "specializations": [
+          {
+            "specialization": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/playable-specialization/613?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Discipline",
+              "id": 613
+            },
+            "talents": [
+              {
+                "talent": {
+                  "name": "Twin Disciplines",
+                  "id": 135379
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Twin Disciplines",
+                    "id": 1225132
+                  },
+                  "description": "Increases the damage and healing of your instant cast spells by 5%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 5
+              },
+              {
+                "talent": {
+                  "name": "Mental Strength",
+                  "id": 135367
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Mental Strength",
+                    "id": 18551
+                  },
+                  "description": "Increases your total Intellect by 10%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 5
+              },
+              {
+                "talent": {
+                  "name": "Mental Agility",
+                  "id": 135372
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Mental Agility",
+                    "id": 14520
+                  },
+                  "description": "Reduces the mana cost of your Smite, Holy Fire, and instant cast spells by 7%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 2
+              },
+              {
+                "talent": {
+                  "name": "Inner Focus",
+                  "id": 135374
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Inner Focus",
+                    "id": 14751
+                  },
+                  "description": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
+                  "cast_time": "Instant",
+                  "cooldown": "3 min cooldown"
+                },
+                "talent_rank": 1
+              },
+              {
+                "talent": {
+                  "name": "Improved Power Word: Shield",
+                  "id": 135376
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Improved Power Word: Shield",
+                    "id": 14748
+                  },
+                  "description": "Increases the damage absorbed by your Power Word: Shield by 20%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 3
+              },
+              {
+                "talent": {
+                  "name": "Meditation",
+                  "id": 135373
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Meditation",
+                    "id": 14521
+                  },
+                  "description": "Allows 50% of your Mana regeneration to continue while casting.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 3
+              }
+            ],
+            "specialization_name": "Discipline",
+            "spent_points": 19
+          },
+          {
+            "specialization": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/playable-specialization/56?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Holy",
+              "id": 56
+            },
+            "talents": [
+              {
+                "talent": {
+                  "name": "Improved Renew",
+                  "id": 135396
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Improved Renew",
+                    "id": 14908
+                  },
+                  "description": "Increases the amount healed by your Renew spell by 15%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 3
+              },
+              {
+                "talent": {
+                  "name": "Holy Specialization",
+                  "id": 142601
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Holy Specialization",
+                    "id": 14889
+                  },
+                  "description": "Increases the critical effect chance of your Holy spells by 5%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 5
+              },
+              {
+                "talent": {
+                  "name": "Divine Fury",
+                  "id": 135393
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Divine Fury",
+                    "id": 18530
+                  },
+                  "description": "Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by 0.5 sec.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 5
+              },
+              {
+                "talent": {
+                  "name": "Inspiration",
+                  "id": 135390
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Inspiration",
+                    "id": 14892
+                  },
+                  "description": "Your non-periodic critical heals increase your target's Armor by 25% for 15 sec.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 3
+              },
+              {
+                "talent": {
+                  "name": "Improved Healing",
+                  "id": 135388
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Improved Healing",
+                    "id": 14912
+                  },
+                  "description": "Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by 15%.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 3
+              },
+              {
+                "talent": {
+                  "name": "Holy Binding",
+                  "id": 135386
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Holy Binding",
+                    "id": 1328569
+                  },
+                  "description": "Each time you heal a target other than yourself with Flash Heal, you are healed for 50% as much. This healing generates no threat.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 1
+              },
+              {
+                "talent": {
+                  "name": "Litany of Light",
+                  "id": 135385
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Litany of Light",
+                    "id": 1317006
+                  },
+                  "description": "When you cast a healing spell, gain Mana equal to 10% of the base cost of the spell if your previous heal was a different spell.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 2
+              },
+              {
+                "talent": {
+                  "name": "Spiritual Guidance",
+                  "id": 135383
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Spiritual Guidance",
+                    "id": 14901
+                  },
+                  "description": "Increases your spell healing by up to 5% of your total Spirit and your spell damage by up to 1% of your total Spirit.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 1
+              }
+            ],
+            "specialization_name": "Holy",
+            "spent_points": 23
+          }
+        ]
+      }
+    ]
+  },
+  "ms": 143,
+  "bytes": 9314,
+  "url": "/profile/wow/character/ruut-kit/specializations?namespace=profile-forever-us&locale=en_US"
+}

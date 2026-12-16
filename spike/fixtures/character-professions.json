@@ -1,0 +1,649 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/professions?namespace=profile-forever-us"
+      }
+    },
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    },
+    "primaries": [
+      {
+        "profession": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/profession/171?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Alchemy",
+          "id": 171
+        },
+        "tiers": [
+          {
+            "skill_points": 300,
+            "max_skill_points": 300,
+            "tier": {
+              "name": "Alchemy",
+              "id": 2937
+            },
+            "known_recipes": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2907?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Minor Discolored Healing Potion",
+                "id": 2907
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/12322?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Draught of Greater Water Breathing",
+                "id": 12322
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1814?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Wisdom",
+                "id": 1814
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1816?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lesser Mana Potion",
+                "id": 1816
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1819?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lesser Troll's Blood Elixir",
+                "id": 1819
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1820?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Lesser Defense",
+                "id": 1820
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1832?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Minor Troll's Blood Elixir",
+                "id": 1832
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1931?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lesser Invisibility Potion",
+                "id": 1931
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1933?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Lesser Fortitude",
+                "id": 1933
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1935?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mana Potion",
+                "id": 1935
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1378?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Minor Strength",
+                "id": 1378
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1379?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Minor Mana Potion",
+                "id": 1379
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1380?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Minor Rejuvenation Potion",
+                "id": 1380
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1382?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Minor Fortitude",
+                "id": 1382
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1383?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Swiftness Potion",
+                "id": 1383
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5997?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Agility",
+                "id": 5997
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5998?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Defense",
+                "id": 5998
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5999?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Oil of Immolation",
+                "id": 5999
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6000?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Greater Mana Potion",
+                "id": 6000
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6007?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Philosopher's Stone",
+                "id": 6007
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6008?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Draught of Detect Undead",
+                "id": 6008
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6009?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Arcane Elixir",
+                "id": 6009
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6010?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Invisibility Potion",
+                "id": 6010
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6011?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Greater Intellect",
+                "id": 6011
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6013?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Greater Agility",
+                "id": 6013
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6019?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Draught of Detect Demon",
+                "id": 6019
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/8596?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dreamless Sleep Potion",
+                "id": 8596
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/9936?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Stonescale Oil",
+                "id": 9936
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6848?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Catseye Draught",
+                "id": 6848
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4393?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Blackmouth Oil",
+                "id": 4393
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4394?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Fire Oil",
+                "id": 4394
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4395?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Swim Speed Potion",
+                "id": 4395
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4396?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Fire Power",
+                "id": 4396
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/9938?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Superior Mana Potion",
+                "id": 9938
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/9840?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Transmute: Arcanite",
+                "id": 9840
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4176?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Draught of Water Breathing",
+                "id": 4176
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4178?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Minor Defense",
+                "id": 4178
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52646?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mana Well",
+                "id": 52646
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52729?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Major Discolored Healing Potion",
+                "id": 52729
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54453?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Cerulean Dye",
+                "id": 54453
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54454?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magenta Dye",
+                "id": 54454
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54455?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Viridian Dye",
+                "id": 54455
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54456?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sulfuric Acid",
+                "id": 54456
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54556?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Strength",
+                "id": 54556
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54200?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Superior Discolored Healing Potion",
+                "id": 54200
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54210?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Minor Arcane Elixir",
+                "id": 54210
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54211?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Elixir of Minor Force",
+                "id": 54211
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "profession": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/profession/182?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Herbalism",
+          "id": 182
+        },
+        "tiers": [
+          {
+            "skill_points": 300,
+            "max_skill_points": 300,
+            "tier": {
+              "name": "Herbalism",
+              "id": 2944
+            },
+            "known_recipes": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6216?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Herbalism",
+                "id": 6216
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1419?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Herbalism",
+                "id": 1419
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54117?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Herbalism",
+                "id": 54117
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52642?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Incense Candle",
+                "id": 52642
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "secondaries": [
+      {
+        "profession": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/profession/185?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Cooking",
+          "id": 185
+        },
+        "tiers": [
+          {
+            "skill_points": 108,
+            "max_skill_points": 150,
+            "tier": {
+              "name": "Cooking",
+              "id": 2939
+            },
+            "known_recipes": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1535?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Charred Wolf Meat",
+                "id": 1535
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1536?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Spiced Wolf Meat",
+                "id": 1536
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1537?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Roasted Boar Meat",
+                "id": 1537
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1538?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Coyote Steak",
+                "id": 1538
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11977?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Gingerbread Cookie",
+                "id": 11977
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/3964?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Boiled Clams",
+                "id": 3964
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4786?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Herb Baked Egg",
+                "id": 4786
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52640?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Basic Campfire",
+                "id": 52640
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "profession": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/profession/356?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Fishing",
+          "id": 356
+        },
+        "tiers": [
+          {
+            "skill_points": 23,
+            "max_skill_points": 75,
+            "tier": {
+              "name": "Fishing",
+              "id": 2943
+            },
+            "known_recipes": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4344?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Fishing",
+                "id": 4344
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "profession": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/profession/129?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "First Aid",
+          "id": 129
+        },
+        "tiers": [
+          {
+            "skill_points": 225,
+            "max_skill_points": 225,
+            "tier": {
+              "name": "First Aid",
+              "id": 2942
+            },
+            "known_recipes": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4414?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Silk Bandage",
+                "id": 4414
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4415?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Silk Bandage",
+                "id": 4415
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4417?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Anti-Venom",
+                "id": 4417
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1838?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Linen Bandage",
+                "id": 1838
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1839?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Linen Bandage",
+                "id": 1839
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1840?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Wool Bandage",
+                "id": 1840
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1841?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Wool Bandage",
+                "id": 1841
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5767?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mageweave Bandage",
+                "id": 5767
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52641?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "First Aid Kit",
+                "id": 52641
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54191?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Minor Healing Potion",
+                "id": 54191
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54192?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lesser Healing Potion",
+                "id": 54192
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54193?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Healing Potion",
+                "id": 54193
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55743?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Woolen Tourniquet",
+                "id": 55743
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55747?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Simple Poultice",
+                "id": 55747
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ms": 144,
+  "bytes": 12570,
+  "url": "/profile/wow/character/ruut-kit/professions?namespace=profile-forever-us&locale=en_US"
+}

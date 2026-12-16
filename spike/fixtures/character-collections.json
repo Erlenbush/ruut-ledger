@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/collections?namespace=profile-forever-us"
+      }
+    },
+    "pets": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/collections/pets?namespace=profile-forever-us"
+    },
+    "mounts": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/collections/mounts?namespace=profile-forever-us"
+    },
+    "heirlooms": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/collections/heirlooms?namespace=profile-forever-us"
+    },
+    "toys": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/collections/toys?namespace=profile-forever-us"
+    },
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    },
+    "transmogs": {
+      "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/collections/transmogs?namespace=profile-forever-us"
+    }
+  },
+  "ms": 129,
+  "bytes": 949,
+  "url": "/profile/wow/character/ruut-kit/collections?namespace=profile-forever-us&locale=en_US"
+}

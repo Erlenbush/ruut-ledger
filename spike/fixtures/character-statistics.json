@@ -1,0 +1,190 @@
+{
+  "status": 200,
+  "body": {
+    "_links": {
+      "self": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit/statistics?namespace=profile-forever-us"
+      }
+    },
+    "health": 1777,
+    "power": 3586,
+    "power_type": {
+      "key": {
+        "href": "https://us.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-us"
+      },
+      "name": "Mana",
+      "id": 0
+    },
+    "speed": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "strength": {
+      "base": 27,
+      "effective": 27
+    },
+    "agility": {
+      "base": 39,
+      "effective": 39
+    },
+    "intellect": {
+      "base": 103,
+      "effective": 167
+    },
+    "stamina": {
+      "base": 43,
+      "effective": 70
+    },
+    "melee_crit": {
+      "rating_bonus": 0.5,
+      "value": 2.1884003,
+      "rating_normalized": 7
+    },
+    "melee_haste": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "mastery": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "bonus_armor": 0,
+    "lifesteal": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "versatility": 0,
+    "versatility_damage_done_bonus": 0,
+    "versatility_healing_done_bonus": 0,
+    "versatility_damage_taken_bonus": 0,
+    "avoidance": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "attack_power": 59,
+    "main_hand_damage_min": 70.37857,
+    "main_hand_damage_max": 101.37857,
+    "main_hand_speed": 2.7,
+    "main_hand_dps": 31.806877,
+    "off_hand_damage_min": 4.714286,
+    "off_hand_damage_max": 4.714286,
+    "off_hand_speed": 2,
+    "off_hand_dps": 2.357143,
+    "spell_power": 153,
+    "spell_penetration": 0,
+    "spell_crit": {
+      "rating_bonus": 0.5,
+      "value": 4.7068,
+      "rating_normalized": 7
+    },
+    "mana_regen": 159,
+    "mana_regen_combat": 21,
+    "armor": {
+      "base": 0,
+      "effective": 495
+    },
+    "dodge": {
+      "rating_bonus": 0,
+      "value": 4.9284,
+      "rating_normalized": 0
+    },
+    "parry": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "block": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "ranged_crit": {
+      "rating_bonus": 0.5,
+      "value": 4.5484,
+      "rating_normalized": 7
+    },
+    "ranged_haste": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "spell_haste": {
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
+    },
+    "character": {
+      "key": {
+        "href": "https://us.api.blizzard.com/profile/wow/character/ruut-kit?namespace=profile-forever-us"
+      },
+      "name": "Ruut",
+      "id": 9710797,
+      "surname": "Kit",
+      "slug": "ruut-kit"
+    },
+    "spirit": {
+      "base": 104,
+      "effective": 171
+    },
+    "defense": {
+      "base": 249,
+      "effective": 249
+    },
+    "fire_resistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "shadow_resistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "nature_resistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "arcane_resistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "frost_resistance": {
+      "base": 0,
+      "effective": 0
+    },
+    "movement_speed": 100,
+    "ranged_attack_power": 42,
+    "ranged_damage_min": 64.799995,
+    "ranged_damage_max": 122.03999,
+    "expertise": 0,
+    "off_hand_expertise": 0,
+    "armor_penetration": 0,
+    "spell_healing": 171,
+    "melee_hit": {
+      "rating_bonus": 0.7,
+      "value": 0.7,
+      "rating_normalized": 7
+    },
+    "off_hand_hit": {
+      "rating_bonus": 0.7,
+      "value": 0.7,
+      "rating_normalized": 7
+    },
+    "ranged_hit": {
+      "rating_bonus": 0.7,
+      "value": 0.7,
+      "rating_normalized": 7
+    },
+    "spell_hit": {
+      "rating_bonus": 0.7,
+      "value": 0.7,
+      "rating_normalized": 7
+    }
+  },
+  "ms": 123,
+  "bytes": 2777,
+  "url": "/profile/wow/character/ruut-kit/statistics?namespace=profile-forever-us&locale=en_US"
+}
