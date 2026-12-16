@@ -24,6 +24,8 @@ export interface ItemMeta {
   quality: string | null;
   icon: string | null;
   item_level: number | null;
+  /** Blizzard inventory type, e.g. HEAD or NON_EQUIP. */
+  inventory_type: string | null;
   api_status: string;
 }
 

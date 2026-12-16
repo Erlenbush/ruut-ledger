@@ -7,6 +7,33 @@ import { dailyMaintenance } from "./jobs/maintenance";
 
 const app = new Hono<{ Bindings: Env; Variables: { identity: AccessIdentity } }>();
 
+// Hardening headers on every response (HTML, assets and API).
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: https://render.worldofwarcraft.com",
+  "connect-src 'self'",
+  "worker-src 'self'",
+  "manifest-src 'self'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+].join("; ");
+
+app.use("*", async (c, next) => {
+  await next();
+  // Asset responses have immutable headers: copy before editing.
+  c.res = new Response(c.res.body, c.res);
+  const h = c.res.headers;
+  h.set("Content-Security-Policy", CSP);
+  h.set("X-Content-Type-Options", "nosniff");
+  h.set("Referrer-Policy", "no-referrer");
+  h.set("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=()");
+  h.set("Cross-Origin-Opener-Policy", "same-origin");
+  if (c.req.path.startsWith("/api/")) h.set("Cache-Control", "no-store");
+});
+
 app.use("*", requireAccess);
 
 app.get("/api/health", (c) => c.json({ ok: true, identity: c.get("identity").kind }));

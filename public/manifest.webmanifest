@@ -1,9 +1,16 @@
 {
   "name": "Ruut Ledger",
   "short_name": "Ledger",
-  "start_url": "/",
+  "description": "Ruut Kit's character history, auction prices and gold.",
+  "id": "/",
+  "start_url": "/#/character",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#14110d",
   "theme_color": "#14110d",
-  "icons": []
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
 }

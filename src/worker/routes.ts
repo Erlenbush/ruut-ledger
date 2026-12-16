@@ -21,7 +21,7 @@ type App = { Bindings: Env; Variables: { identity: AccessIdentity } };
 export const api = new Hono<App>();
 
 const DAY = 86400;
-const ITEM_COLS = "i.name, i.quality, i.icon, i.item_level, COALESCE(i.api_status, 'pending') AS api_status";
+const ITEM_COLS = "i.name, i.quality, i.icon, i.item_level, i.slot AS inventory_type, COALESCE(i.api_status, 'pending') AS api_status";
 
 /** Group [key, ts, v] rows into series, carrying the last pre-window value to the window start. */
 function seriesBy<K>(rows: { k: K; ts: number; v: number }[], since: number): Map<K, Point[]> {
@@ -254,6 +254,7 @@ api.get("/watchlist", async (c) => {
     quality: r.quality as string | null,
     icon: r.icon as string | null,
     item_level: r.item_level as number | null,
+    inventory_type: r.inventory_type as string | null,
     api_status: r.api_status as string,
     rule: r.rule as WatchRow["rule"],
     price: r.price as number,
