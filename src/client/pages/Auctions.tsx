@@ -9,7 +9,7 @@ import { SERIES } from "../tokens";
 
 type Sub = "profit" | "watch";
 
-function useHouse(): [number | null, (h: number | null) => void, HouseInfo[] | null] {
+export function useHouse(): [number | null, (h: number | null) => void, HouseInfo[] | null] {
   const houses = useApi<HouseInfo[]>("/api/houses");
   const [house, setHouse] = useState<number | null>(() => {
     const v = localStorage.getItem("ruut:house");

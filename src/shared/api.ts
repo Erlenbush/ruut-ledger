@@ -112,3 +112,20 @@ export interface ProfitResponse {
   rows: (RecipeProfit & { craftedName: string | null; craftedQuality: string | null; profession: string | null })[];
   names: Record<number, string>;
 }
+
+export interface InventoryRow extends ItemMeta {
+  container: "bags" | "bank";
+  count: number;
+  /** Per unit, copper: AH p10 after the AH cut, or the vendor sell price, whichever is higher. */
+  unit_value: number | null;
+  value_source: "ah" | "vendor" | null;
+}
+
+export interface InventoryResponse {
+  house: number | null;
+  hour: number | null;
+  ahCutBps: number;
+  snapshots: { bags: number | null; bank: number | null };
+  rows: InventoryRow[];
+  totals: { bags: number; bank: number; unpriced: number };
+}

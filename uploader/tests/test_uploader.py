@@ -72,11 +72,12 @@ class PayloadTest(unittest.TestCase):
 class _Handler(http.server.BaseHTTPRequestHandler):
     received: list[tuple[object, bytes]] = []
     reply: tuple[str, bytes] = ("application/json", b'{"ok":true}')
+    code = 200
 
     def do_POST(self) -> None:  # noqa: N802
         body = self.rfile.read(int(self.headers["Content-Length"]))
         _Handler.received.append((self.headers, body))  # email.message: case-insensitive get
-        self.send_response(200)
+        self.send_response(_Handler.code)
         self.send_header("Content-Type", _Handler.reply[0])
         self.end_headers()
         self.wfile.write(_Handler.reply[1])
@@ -92,6 +93,7 @@ class UploadTest(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         _Handler.received.clear()
         _Handler.reply = ("application/json", b'{"ok":true}')
+        _Handler.code = 200
         self.cfg = {
             "site_url": f"http://127.0.0.1:{self.server.server_port}",
             "client_id": "id.access",
@@ -123,6 +125,30 @@ class UploadTest(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             uploader.upload_once(self.cfg, state)
         self.assertIsNone(state.last)
+
+    def test_unmatched_character_is_resent(self) -> None:
+        _Handler.reply = ("application/json", b'{"ok":true,"duplicate":false,"unmatched":["Ruut"]}')
+        state = uploader.State(Path(self.tmp.name) / "state.json")
+        self.assertEqual(uploader.upload_once(self.cfg, state), "unmatched")
+        self.assertIsNone(state.last)
+        self.assertEqual(uploader.upload_once(self.cfg, state), "unmatched")
+        self.assertEqual(len(_Handler.received), 2)
+
+    def test_rejected_upload_raises_permanent_error(self) -> None:
+        _Handler.code = 400
+        _Handler.reply = ("application/json", b'{"error":"invalid payload: money"}')
+        state = uploader.State(Path(self.tmp.name) / "state.json")
+        with self.assertRaisesRegex(uploader.UploadRejected, "money"):
+            uploader.upload_once(self.cfg, state)
+        self.assertIsNone(state.last)
+
+    def test_config_requires_https(self) -> None:
+        ini = Path(self.tmp.name) / "c.ini"
+        ini.write_text("[ruut-ledger]\nsite_url = http://ledger.example.com\nclient_id = a\nclient_secret = b\nsaved_variables = x\n", "utf-8")
+        with self.assertRaisesRegex(SystemExit, "https"):
+            uploader.load_config(ini)
+        ini.write_text(ini.read_text("utf-8").replace("http://", "https://"), "utf-8")
+        self.assertEqual(uploader.load_config(ini)["site_url"], "https://ledger.example.com")
 
     def test_missing_file(self) -> None:
         cfg = {**self.cfg, "saved_variables": str(Path(self.tmp.name) / "nope" / "*.lua")}

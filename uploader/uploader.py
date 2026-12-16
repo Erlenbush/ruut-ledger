@@ -23,10 +23,12 @@ import glob
 import hashlib
 import json
 import logging
+import logging.handlers
 import os
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -37,6 +39,7 @@ from lua_sv import LuaParseError, loads  # noqa: E402
 VERSION = "0.1.0"
 POLL_SECONDS = 15
 SETTLE_SECONDS = 2  # wait for WoW to finish writing the file
+UNMATCHED_RETRY_SECONDS = 3600  # the site polls characters hourly
 MAX_BODY = 1_000_000  # the Worker rejects bodies over 1 MB
 
 log = logging.getLogger("ruut-ledger")
@@ -63,6 +66,9 @@ def load_config(path: Path) -> dict[str, str]:
     if missing:
         raise SystemExit(f"missing config: {', '.join(missing)} (set them in {path} or RUUT_LEDGER_* env vars)")
     cfg["site_url"] = cfg["site_url"].rstrip("/")
+    host = urllib.parse.urlsplit(cfg["site_url"]).hostname or ""
+    if not cfg["site_url"].startswith("https://") and host not in ("localhost", "127.0.0.1"):
+        raise SystemExit("site_url must be https:// (the service token would be sent in clear text)")
     return cfg
 
 
@@ -119,13 +125,24 @@ def post(cfg: dict[str, str], body: bytes, timeout: float = 30) -> dict[str, Any
             "User-Agent": f"ruut-ledger-uploader/{VERSION}",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as res:  # noqa: S310 (https URL from local config)
+    try:
+        res_cm = urllib.request.urlopen(req, timeout=timeout)  # noqa: S310 (https URL from local config)
+    except urllib.error.HTTPError as e:
+        detail = e.read(2000).decode("utf-8", "replace")
+        if e.code in (400, 413, 415):
+            raise UploadRejected(f"server rejected the upload ({e.code}): {detail}") from e
+        raise
+    with res_cm as res:
         ctype = res.headers.get("Content-Type", "")
         text = res.read().decode("utf-8", "replace")
         if "application/json" not in ctype:
             # An HTML page here usually means Access answered with a login page: bad service token or policy.
             raise RuntimeError(f"unexpected {ctype or 'response'} from server (Access service token/policy?)")
         return json.loads(text)
+
+
+class UploadRejected(Exception):
+    """The server refused this content (HTTP 400/413/415). Resending the same bytes will not help."""
 
 
 class State:
@@ -175,6 +192,10 @@ def upload_once(cfg: dict[str, str], state: State, dry_run: bool = False) -> str
         return "dry-run"
     res = post(cfg, body)
     log.info("uploaded %d character(s): %s", len(merged["characters"]), res)
+    if res.get("unmatched"):
+        # The site has not polled these characters yet. Keep the hash unsaved so the next run resends.
+        log.warning("site does not know character(s) %s yet; will resend", ", ".join(res["unmatched"]))
+        return "unmatched"
     state.save(digest)
     return "duplicate" if res.get("duplicate") else "uploaded"
 
@@ -190,27 +211,37 @@ def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s",
-        handlers=[logging.StreamHandler()] + ([logging.FileHandler(cfg_dir / "uploader.log", encoding="utf-8")] if cfg_dir.exists() else []),
+        handlers=[logging.StreamHandler()] + ([logging.handlers.RotatingFileHandler(cfg_dir / "uploader.log", maxBytes=1_000_000, backupCount=2, encoding="utf-8")] if cfg_dir.exists() else []),
     )
     cfg = load_config(args.config)
     state = State(cfg_dir / "state.json")
 
     if args.once or args.dry_run:
-        status = upload_once(cfg, state, args.dry_run)
+        try:
+            status = upload_once(cfg, state, args.dry_run)
+        except (UploadRejected, urllib.error.URLError, RuntimeError, OSError, TimeoutError) as e:
+            log.error("upload failed: %s", e)
+            return 1
         log.info("status: %s", status)
         return 0 if status in ("uploaded", "unchanged", "duplicate", "dry-run") else 1
 
     log.info("watching %s", cfg["saved_variables"])
     last_seen: tuple[float, ...] = ()
+    retry_at = 0.0  # resend unchanged content at this time (characters the site did not know yet)
     backoff = POLL_SECONDS
     while True:
         files = find_files(cfg["saved_variables"])
         mtimes = tuple(f.stat().st_mtime for f in files)
-        if mtimes and mtimes != last_seen and time.time() - max(mtimes) >= SETTLE_SECONDS:
+        due = mtimes != last_seen or (retry_at and time.time() >= retry_at)
+        if mtimes and due and time.time() - max(mtimes) >= SETTLE_SECONDS:
             try:
-                upload_once(cfg, state)
+                status = upload_once(cfg, state)
                 last_seen = mtimes
+                retry_at = time.time() + UNMATCHED_RETRY_SECONDS if status == "unmatched" else 0.0
                 backoff = POLL_SECONDS
+            except UploadRejected as e:
+                log.error("%s", e)
+                last_seen = mtimes  # wait for the file to change
             except (urllib.error.URLError, RuntimeError, OSError, TimeoutError) as e:
                 log.warning("upload failed (%s); retrying in %ds", e, backoff)
                 time.sleep(backoff)

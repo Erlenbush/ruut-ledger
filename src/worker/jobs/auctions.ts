@@ -106,9 +106,7 @@ export async function trackedItemIds(db: D1Database): Promise<Set<number>> {
        UNION SELECT rr.item_id FROM recipe_reagents rr JOIN character_recipes cr ON cr.recipe_id = rr.recipe_id
        UNION SELECT r.crafted_item_id FROM recipes r JOIN character_recipes cr ON cr.recipe_id = r.recipe_id
          WHERE r.crafted_item_id IS NOT NULL
-       UNION SELECT i.item_id FROM inventory i
-         JOIN (SELECT character_id, MAX(ts) AS ts FROM inventory GROUP BY character_id) latest
-           ON latest.character_id = i.character_id AND latest.ts = i.ts`,
+       UNION SELECT item_id FROM inventory_latest`,
     )
     .all<{ item_id: number }>();
   return new Set(results.map((r) => r.item_id));

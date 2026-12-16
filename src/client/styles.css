@@ -191,3 +191,7 @@ tr.detail-row td { background: var(--surface-2); }
 .profit-sub { display: flex; gap: 6px; flex-wrap: wrap; align-items: baseline; }
 .profit-detail { margin-top: 6px; padding: 4px 8px; background: var(--surface-2); border-radius: 8px; }
 @media (min-width: 720px) { .slots-bottom { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Gold page */
+.stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 4px 0 12px; }
+.stat-row > div { display: flex; flex-direction: column; gap: 2px; }

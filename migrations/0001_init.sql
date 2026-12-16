@@ -11,6 +11,7 @@ CREATE TABLE characters (
   faction     TEXT NOT NULL,
   class       TEXT,
   race        TEXT,
+  addon_guid  TEXT UNIQUE,                  -- UnitGUID from the addon, bound on first name match
   first_seen  INTEGER NOT NULL,
   updated_at  INTEGER NOT NULL
 );
@@ -121,12 +122,26 @@ CREATE TABLE gold_history (
 
 CREATE TABLE inventory (
   character_id INTEGER NOT NULL REFERENCES characters(id),
-  container    TEXT NOT NULL,               -- 'bags' | 'bank' | bag index
+  container    TEXT NOT NULL,               -- 'bags' | 'bank'
   item_id      INTEGER NOT NULL,
   count        INTEGER NOT NULL,
   ts           INTEGER NOT NULL,
   PRIMARY KEY (character_id, container, item_id, ts)
 );
+
+-- One row per scanned container, so an emptied bank is a real (empty) snapshot
+-- rather than "no data". Latest contents = inventory rows at the latest snapshot ts.
+CREATE TABLE inventory_snapshots (
+  character_id INTEGER NOT NULL REFERENCES characters(id),
+  container    TEXT NOT NULL,
+  ts           INTEGER NOT NULL,
+  PRIMARY KEY (character_id, container, ts)
+);
+
+CREATE VIEW inventory_latest AS
+  SELECT i.character_id, i.container, i.item_id, i.count, i.ts FROM inventory i
+  JOIN (SELECT character_id, container, MAX(ts) AS ts FROM inventory_snapshots GROUP BY character_id, container) l
+    ON l.character_id = i.character_id AND l.container = i.container AND l.ts = i.ts;
 
 -- Idempotent addon uploads: the uploader sends a content hash.
 CREATE TABLE ingest_log (

@@ -1,5 +1,6 @@
 import { Hono } from "hono";
 import { requireAccess, type AccessIdentity } from "./access";
+import { ingest, IngestError, readCapped } from "./ingest";
 import { api } from "./routes";
 import { enqueueAuctionHouses, processAuctionHouse, type AuctionJob } from "./jobs/auctions";
 import { pollCharacters } from "./jobs/characters";
@@ -41,8 +42,18 @@ app.get("/api/health", (c) => c.json({ ok: true, identity: c.get("identity").kin
 
 app.route("/api", api);
 
-// Phase 3: addon upload (zod-validated, 1 MB cap, content-hash dedupe via ingest_log).
-app.post("/api/ingest", (c) => c.json({ error: "not implemented (phase 3)" }, 501));
+// Addon upload from the uploader (service token) or a browser session. See ingest.ts.
+app.post("/api/ingest", async (c) => {
+  const type = c.req.header("Content-Type") ?? "";
+  if (!type.startsWith("application/json")) return c.json({ error: "Content-Type must be application/json" }, 415);
+  try {
+    const raw = await readCapped(c.req.raw);
+    return c.json(await ingest(c.env, raw));
+  } catch (e) {
+    if (e instanceof IngestError) return c.json({ error: e.message }, e.status);
+    throw e;
+  }
+});
 
 // Phase 0 decides whether these ship: Battle.net OAuth for account discovery + gold probe.
 app.get("/auth/*", (c) => c.json({ error: "not implemented (phase 0/1)" }, 501));

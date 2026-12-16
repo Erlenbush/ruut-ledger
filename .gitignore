@@ -9,3 +9,5 @@ spike/.tokens.json
 # Fixtures may contain account-level data; review before committing.
 spike/fixtures/*.private.json
 *.tsbuildinfo
+__pycache__/
+*.pyc

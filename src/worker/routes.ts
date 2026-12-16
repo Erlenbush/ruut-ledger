@@ -5,6 +5,8 @@ import type {
   CharacterListItem,
   GearSlot,
   HouseInfo,
+  InventoryResponse,
+  InventoryRow,
   ItemDetail,
   Point,
   PriceRow,
@@ -111,7 +113,7 @@ api.get("/characters/:slug", async (c) => {
     recentQuests: quests!.results as CharacterDetail["recentQuests"],
     questCount: (questCount!.results[0] as { n: number }).n,
     gold: (gold!.results[0] as CharacterDetail["gold"]) ?? null,
-    goldSeries: (goldHist!.results as { ts: number; v: number }[]).filter((g) => g.ts >= since).map(({ ts, v }) => ({ ts, v })),
+    goldSeries: seriesBy(goldHist!.results as { k: number; ts: number; v: number }[], since).get(0) ?? [],
     lastPolled: lastPolled ?? null,
     lastChanged: (hashes!.results[0] as { changed: number | null }).changed,
   };
@@ -143,6 +145,47 @@ async function defaultHouse(env: Env): Promise<number | null> {
 }
 
 const houseParam = (v: string | undefined) => (v && /^\d+$/.test(v) ? Number(v) : null);
+
+api.get("/characters/:slug/inventory", async (c) => {
+  const db = c.env.DB;
+  const id = await db.prepare("SELECT id FROM characters WHERE slug = ?").bind(c.req.param("slug")).first<number>("id");
+  if (id == null) return c.json({ error: "character not found" }, 404);
+  const house = houseParam(c.req.query("house")) ?? (await defaultHouse(c.env));
+  const hour = house ? await db.prepare("SELECT MAX(hour) AS h FROM price_hourly WHERE house_id = ?").bind(house).first<number>("h") : null;
+  const cutBps = Number(c.env.AH_CUT_BPS);
+  const [rows, snaps] = await db.batch([
+    db.prepare(
+      `SELECT l.container, l.item_id, l.count, ${ITEM_COLS}, i.sell_price, p.p10
+       FROM inventory_latest l LEFT JOIN items i USING (item_id)
+       LEFT JOIN price_hourly p ON p.item_id = l.item_id AND p.house_id = ?2 AND p.hour = ?3
+       WHERE l.character_id = ?1`,
+    ).bind(id, house, hour),
+    db.prepare("SELECT container, MAX(ts) AS ts FROM inventory_snapshots WHERE character_id = ? GROUP BY container").bind(id),
+  ]);
+  const totals = { bags: 0, bank: 0, unpriced: 0 };
+  const out: InventoryRow[] = (rows!.results as (InventoryRow & { sell_price: number | null; p10: number | null })[]).map(
+    ({ sell_price, p10, ...r }) => {
+      const ah = p10 != null ? Math.floor((p10 * (10_000 - cutBps)) / 10_000) : null;
+      const vendor = sell_price && sell_price > 0 ? sell_price : null;
+      const unit = ah != null && (vendor == null || ah >= vendor) ? ah : vendor;
+      const row: InventoryRow = { ...r, unit_value: unit, value_source: unit == null ? null : unit === ah ? "ah" : "vendor" };
+      if (unit == null) totals.unpriced++;
+      else totals[r.container] += unit * r.count;
+      return row;
+    },
+  );
+  out.sort((a, b) => (b.unit_value ?? 0) * b.count - (a.unit_value ?? 0) * a.count || (a.name ?? "").localeCompare(b.name ?? ""));
+  const snapTs = new Map((snaps!.results as { container: string; ts: number }[]).map((r) => [r.container, r.ts]));
+  const body: InventoryResponse = {
+    house,
+    hour,
+    ahCutBps: cutBps,
+    snapshots: { bags: snapTs.get("bags") ?? null, bank: snapTs.get("bank") ?? null },
+    rows: out,
+    totals,
+  };
+  return c.json(body);
+});
 
 api.get("/items", async (c) => {
   const q = (c.req.query("q") ?? "").trim();
