@@ -1,0 +1,87 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  WRANGLER_SEND_METRICS: "false"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y --no-install-recommends lua5.1
+      - run: npm ci
+      - name: Typecheck and build
+        run: npm run build
+      - name: Unit and integration tests (local D1/R2 via Miniflare)
+        run: npm test
+      - name: Uploader tests
+        run: python -I -m unittest discover -s uploader/tests
+      - name: Addon harness (both container APIs)
+        run: |
+          lua5.1 addon/test/harness.lua
+          lua5.1 addon/test/harness.lua legacy
+      - name: Contract fixture is current
+        run: |
+          lua5.1 addon/test/harness.lua modern uploader/tests/fixtures/RuutLedger.lua
+          python -I uploader/tests/regen_contract.py
+          git diff --exit-code -- uploader/tests/fixtures
+
+  deploy:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Ready to deploy?
+        id: gate
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::Deploy skipped: set the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repository secrets."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          elif grep -q 'REPLACE' wrangler.jsonc; then
+            echo "::notice::Deploy skipped: wrangler.jsonc still has REPLACE placeholders (D1 database_id, Access team domain)."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-node@v7
+        if: steps.gate.outputs.ready == 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - if: steps.gate.outputs.ready == 'true'
+        run: npm ci
+      - name: Apply D1 migrations
+        if: steps.gate.outputs.ready == 'true'
+        run: npx wrangler d1 migrations apply ruut-ledger --remote
+      - name: Build and deploy
+        if: steps.gate.outputs.ready == 'true'
+        run: npm run deploy

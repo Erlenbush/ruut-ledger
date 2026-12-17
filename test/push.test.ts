@@ -9,24 +9,24 @@ import { describe, expect, it } from "vitest";
 
 const b64u = (s: string) => new Uint8Array(Buffer.from(s, "base64url"));
 const enc = (s: string) => new TextEncoder().encode(s);
-const cat = (...parts: Uint8Array[]) => {
+const cat = (...parts: Uint8Array<ArrayBuffer>[]) => {
   const out = new Uint8Array(parts.reduce((n, p) => n + p.length, 0));
   let o = 0;
   for (const p of parts) out.set(p, (o += p.length) - p.length);
   return out;
 };
 
-async function hmac(key: Uint8Array, data: Uint8Array) {
+async function hmac(key: Uint8Array<ArrayBuffer>, data: Uint8Array<ArrayBuffer>) {
   const k = await crypto.subtle.importKey("raw", key, { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   return new Uint8Array(await crypto.subtle.sign("HMAC", k, data));
 }
 /** HKDF with a single expand block (all outputs here are <= 32 bytes). */
-async function hkdf(salt: Uint8Array, ikm: Uint8Array, info: Uint8Array, len: number) {
+async function hkdf(salt: Uint8Array<ArrayBuffer>, ikm: Uint8Array<ArrayBuffer>, info: Uint8Array<ArrayBuffer>, len: number) {
   const prk = await hmac(salt, ikm);
   return (await hmac(prk, cat(info, new Uint8Array([1])))).slice(0, len);
 }
 
-async function decrypt(message: Uint8Array, uaPrivateD: string, uaPublic: Uint8Array, authSecret: Uint8Array): Promise<string> {
+async function decrypt(message: Uint8Array<ArrayBuffer>, uaPrivateD: string, uaPublic: Uint8Array<ArrayBuffer>, authSecret: Uint8Array<ArrayBuffer>): Promise<string> {
   // RFC 8188 header: salt(16) | rs(4) | idlen(1) | keyid(idlen = 65, the sender's public key)
   const salt = message.slice(0, 16);
   const idlen = message[20]!;
@@ -69,12 +69,12 @@ describe("RFC 8291 decryptor (test oracle)", () => {
 describe("push library output", () => {
   it("is RFC 8291 aes128gcm that a browser can decrypt, with a valid VAPID header", async () => {
     // Browser subscription keys
-    const ua = (await crypto.subtle.generateKey({ name: "ECDH", namedCurve: "P-256" }, true, ["deriveBits"])) as CryptoKeyPair;
+    const ua = (await crypto.subtle.generateKey({ name: "ECDH", namedCurve: "P-256" }, true, ["deriveBits"])) as { publicKey: CryptoKey; privateKey: CryptoKey };
     const uaPublic = new Uint8Array(await crypto.subtle.exportKey("raw", ua.publicKey));
     const uaJwk = await crypto.subtle.exportKey("jwk", ua.privateKey);
     const auth = crypto.getRandomValues(new Uint8Array(16));
     // Server VAPID keys, in the format scripts/vapid-keys.mjs prints
-    const vk = (await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"])) as CryptoKeyPair;
+    const vk = (await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"])) as { publicKey: CryptoKey; privateKey: CryptoKey };
     const vapidPublic = Buffer.from(await crypto.subtle.exportKey("raw", vk.publicKey)).toString("base64url");
     const vapidPrivate = (await crypto.subtle.exportKey("jwk", vk.privateKey)).d!;
 
