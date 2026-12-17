@@ -129,3 +129,19 @@ export interface InventoryResponse {
   rows: InventoryRow[];
   totals: { bags: number; bank: number; unpriced: number };
 }
+
+export interface PushStatus {
+  /** VAPID public key (base64url), or null if the server has no VAPID keys yet. */
+  publicKey: string | null;
+  devices: number;
+}
+
+export interface AlertRow {
+  item_id: number;
+  name: string | null;
+  rule: "below" | "above";
+  price: number;
+  house_id: number;
+  ts: number;
+  sent: number;
+}

@@ -63,7 +63,7 @@ self.addEventListener("fetch", (e) => {
   }
 });
 
-// Phase 4: Web Push.
+// Web Push: payloads are {title, body, tag, url} from src/worker/push.ts.
 self.addEventListener("push", (e) => {
   let data = {};
   try {
@@ -95,5 +95,21 @@ self.addEventListener("notificationclick", (e) => {
       }
       return self.clients.openWindow(target);
     }),
+  );
+});
+
+// The browser rotated the subscription: re-subscribe with the same server key and tell the site.
+self.addEventListener("pushsubscriptionchange", (e) => {
+  const key = e.oldSubscription && e.oldSubscription.options.applicationServerKey;
+  if (!key) return;
+  e.waitUntil(
+    self.registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key }).then((sub) =>
+      fetch("/api/push/subscription", {
+        method: "PUT",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(sub.toJSON()),
+      }),
+    ),
   );
 });

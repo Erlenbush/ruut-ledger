@@ -19,9 +19,11 @@
     "spike:token": "node --env-file=spike/.env spike/01-profile.mjs",
     "spike:oauth": "node --env-file=spike/.env spike/02-oauth-gold.mjs",
     "spike:auctions": "node --env-file=spike/.env spike/03-auctions.mjs",
-    "spike:items": "node --env-file=spike/.env spike/04-item-coverage.mjs"
+    "spike:items": "node --env-file=spike/.env spike/04-item-coverage.mjs",
+    "vapid:keys": "node scripts/vapid-keys.mjs"
   },
   "dependencies": {
+    "@block65/webcrypto-web-push": "^2.0.0",
     "@streamparser/json": "^0.0.26",
     "hono": "^5.0.3",
     "jose": "^6.3.1",

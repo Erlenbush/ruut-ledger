@@ -2,6 +2,7 @@ import JSONParser from "@streamparser/json/jsonparser.js";
 import { z } from "zod";
 import { AuctionAggregator } from "../../shared/auctionAggregate";
 import { BlizzardClient, recordEndpoint } from "../blizzard";
+import { evaluateAlerts } from "../push";
 
 /**
  * Auctions: cron `20 * * * *` discovers houses and enqueues one message per
@@ -147,5 +148,6 @@ export async function processAuctionHouse(env: Env, job: AuctionJob, api = new B
   );
   for (let i = 0; i < rows.length; i += 500) await env.DB.batch(rows.slice(i, i + 500));
   console.log(`house ${job.houseId} (${job.houseName}): ${agg.seen} listings, ${rows.length} tracked items stored`);
-  // Phase 4: evaluate watchlist rules for this house and send Web Push.
+  const fired = await evaluateAlerts(env, job.houseId, job.hour);
+  if (fired) console.log(`house ${job.houseId}: ${fired} alert rule(s) matched`);
 }

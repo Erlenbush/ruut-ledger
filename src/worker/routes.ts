@@ -10,14 +10,17 @@ import type {
   ItemDetail,
   Point,
   PriceRow,
+  AlertRow,
   ProfitResponse,
   ProfRow,
+  PushStatus,
   RepRow,
   WatchRow,
 } from "../shared/api";
 import { computeProfit, sortProfits, type PriceInfo } from "../shared/profit";
 import type { AccessIdentity } from "./access";
 import { nowSec } from "./db";
+import { pushAll, vapidConfigured } from "./push";
 
 type App = { Bindings: Env; Variables: { identity: AccessIdentity } };
 export const api = new Hono<App>();
@@ -337,5 +340,53 @@ api.delete("/watchlist/:id{[0-9]+}/:rule{below|above|track}", async (c) => {
 
 api.get("/status", async (c) => {
   const { results } = await c.env.DB.prepare("SELECT * FROM endpoint_status ORDER BY endpoint").all();
+  return c.json(results);
+});
+
+// --- Web Push ---------------------------------------------------------------
+
+const b64url = z.string().regex(/^[A-Za-z0-9_-]+={0,2}$/);
+const Subscription = z.object({
+  endpoint: z.url({ protocol: /^https$/ }).max(1000),
+  keys: z.object({ p256dh: b64url.max(200), auth: b64url.max(100) }),
+});
+
+api.get("/push", async (c) => {
+  const devices = (await c.env.DB.prepare("SELECT COUNT(*) AS n FROM push_subscriptions").first<number>("n")) ?? 0;
+  const body: PushStatus = { publicKey: vapidConfigured(c.env) ? c.env.VAPID_PUBLIC_KEY! : null, devices };
+  return c.json(body);
+});
+
+api.put("/push/subscription", async (c) => {
+  const parsed = Subscription.safeParse(await c.req.json().catch(() => null));
+  if (!parsed.success) return c.json({ error: z.prettifyError(parsed.error) }, 400);
+  const { endpoint, keys } = parsed.data;
+  await c.env.DB.prepare(
+    `INSERT INTO push_subscriptions (endpoint, keys, created_at) VALUES (?, ?, ?)
+     ON CONFLICT(endpoint) DO UPDATE SET keys = excluded.keys`,
+  )
+    .bind(endpoint, JSON.stringify(keys), nowSec())
+    .run();
+  return c.json({ ok: true });
+});
+
+api.delete("/push/subscription", async (c) => {
+  const endpoint = z.object({ endpoint: z.string().max(1000) }).safeParse(await c.req.json().catch(() => null));
+  if (!endpoint.success) return c.json({ error: "endpoint required" }, 400);
+  await c.env.DB.prepare("DELETE FROM push_subscriptions WHERE endpoint = ?").bind(endpoint.data.endpoint).run();
+  return c.json({ ok: true });
+});
+
+api.post("/push/test", async (c) => {
+  if (!vapidConfigured(c.env)) return c.json({ error: "VAPID keys are not configured on the server" }, 503);
+  const sent = await pushAll(c.env, { title: "Ruut Ledger", body: "Test notification: alerts will arrive like this.", tag: "test", url: "/#/more" });
+  return c.json({ sent });
+});
+
+api.get("/alerts", async (c) => {
+  const { results } = await c.env.DB.prepare(
+    `SELECT a.item_id, i.name, a.rule, a.price, a.house_id, a.ts, a.sent
+     FROM alert_log a LEFT JOIN items i USING (item_id) ORDER BY a.ts DESC LIMIT 50`,
+  ).all<AlertRow>();
   return c.json(results);
 });

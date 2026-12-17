@@ -5,7 +5,10 @@ interface Env {
   BLIZZARD_CLIENT_SECRET: string;
   ACCESS_AUD: string;
   VAPID_PUBLIC_KEY?: string;
+  /** VAPID private key: the base64url `d` of a P-256 key (scripts/vapid-keys.mjs). */
   VAPID_PRIVATE_KEY?: string;
+  /** VAPID contact, "mailto:you@example.com" or an https URL (RFC 8292 sub claim). */
+  VAPID_SUBJECT?: string;
   /** Optional: pin the uploader's service-token client id (Access `common_name`). */
   INGEST_CLIENT_ID?: string;
   /** Local dev only: pre-issued client-credentials token; skips the OAuth exchange. */

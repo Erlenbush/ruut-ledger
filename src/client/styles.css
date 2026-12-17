@@ -195,3 +195,4 @@ tr.detail-row td { background: var(--surface-2); }
 /* Gold page */
 .stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 4px 0 12px; }
 .stat-row > div { display: flex; flex-direction: column; gap: 2px; }
+.button-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
