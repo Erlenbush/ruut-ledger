@@ -1,5 +1,40 @@
 # Changelog
 
+## [0.2.0] — 2026-12-17
+
+Phases 1–4: character history, auction profit, the addon gold ledger and Web Push alerts, plus CI. Not yet deployed.
+
+### Backend
+- **Character poller** — equipment (as validity ranges), reputations, professions and completed quests, each written only when its payload hash changes; quest baseline imported without fake dates.
+- **Metadata** — items (with icons and vendor prices; 404s marked and retried weekly) and all known recipes with reagents.
+- **Auctions** — tracked items = watchlist + gear + latest bags/bank + recipe reagents and outputs; hourly min/p10/median per house.
+- **`/api/ingest`** — 1 MB cap, schema validation, SHA-256 dedupe, GUID/name character matching, idempotent gold and inventory writes, timestamp sanity checks.
+- **Inventory snapshots** — empty containers are real snapshots; bags and bank tracked separately (D-012).
+- **Web Push** — RFC 8291 `aes128gcm` + VAPID; watchlist below/above rules on min_buyout with a 6 h cooldown; expired devices removed (D-011, D-013).
+- **Daily maintenance** — metadata refresh and inventory rollup.
+
+### API
+- `/api/characters`, `/api/characters/:slug`, `/api/characters/:slug/inventory`, `/api/houses`, `/api/items`, `/api/items/:id`, `/api/profit`, `/api/watchlist`, `/api/push`, `/api/push/subscription`, `/api/push/test`, `/api/alerts`, `/api/status`.
+- **Security headers** (CSP, nosniff, COOP, no-referrer) on every response; **CSRF guard** on API writes (D-015).
+
+### Frontend
+- **Character** — paper-doll gear, level chart, reputations and professions with sparklines, recent quests, gear changes.
+- **Auctions** — house picker, profit cards with reagents, item search, item price chart and per-house table, watchlist with alert prices.
+- **Gold** — balance chart, daily net change, bags & bank with values.
+- **More** — notification enable/test/disable (iOS Home Screen guidance), recent alerts, data-source health.
+- **PWA** — service worker (cache-first assets, network-first API with offline banner), icons, push and resubscribe handlers.
+
+### Addon and uploader
+- **RuutLedger addon** — money log, bags and bank per character; works with `C_Container` or legacy container APIs.
+- **Uploader** — stdlib Python; Lua SavedVariables parser, deterministic JSON, Access service-token headers, resend while unmatched, stops on permanent rejections, https only.
+- **Windows installer** — copies addon and uploader, writes a user-only config, registers a logon scheduled task.
+
+### Tests
+- 68 Vitest tests including integration tests on local D1/R2 with real API fixtures, a cross-language ingest contract fixture, and an RFC 8291 test-vector oracle for push encryption; 14 Python tests; addon harness for both container APIs.
+
+### Infrastructure
+- **CI** — typecheck, build, all test suites, contract-fixture freshness; deploy (migrations first) on main once Cloudflare secrets are set and placeholders are filled.
+
 ## [0.1.1] — 2026-12-16
 
 Phase 0 results against the live Forever API (steps 1, 3 and 4).

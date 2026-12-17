@@ -107,3 +107,17 @@ describe("API", () => {
     expect((await call("/api/nope")).status).toBe(404);
   });
 });
+
+describe("CSRF guard", () => {
+  it("refuses writes from another origin and allows same-origin and Origin-less clients", async () => {
+    const body = JSON.stringify({ item_id: 2447, rule: "track" });
+    const put = (headers: Record<string, string>) => call("/api/watchlist", { method: "PUT", body, headers: { "Content-Type": "application/json", ...headers } });
+    expect((await put({ Origin: "https://evil.example" })).status).toBe(403);
+    expect((await put({ "Sec-Fetch-Site": "cross-site" })).status).toBe(403);
+    expect((await put({ Origin: "http://localhost" })).status).toBe(200);
+    expect((await put({})).status).toBe(200);
+    // Reads are unaffected.
+    expect((await call("/api/watchlist", { headers: { Origin: "https://evil.example" } })).status).toBe(200);
+  });
+});
+

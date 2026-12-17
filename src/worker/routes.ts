@@ -319,7 +319,7 @@ const WatchBody = z.object({
 
 api.put("/watchlist", async (c) => {
   const parsed = WatchBody.safeParse(await c.req.json().catch(() => null));
-  if (!parsed.success) return c.json({ error: parsed.error.message }, 400);
+  if (!parsed.success) return c.json({ error: z.prettifyError(parsed.error) }, 400);
   const { item_id, rule, price } = parsed.data;
   if (rule !== "track" && price <= 0) return c.json({ error: "price must be > 0 for below/above rules" }, 400);
   await c.env.DB.batch([

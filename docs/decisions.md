@@ -30,15 +30,17 @@ and `assets.run_worker_first` (the last three are security controls here).
 *Reopen:* when `cf` leaves beta and `cf migrate` carries every binding and
 setting; diff the generated config against `wrangler.jsonc` before switching.
 
-## D-004 Phase 2 needs a recipes data source the brief doesn't define — partly resolved
+## D-004 Phase 2 needs a recipes data source the brief doesn't define — resolved 2026-12-16
 "Tracked items" include reagents and outputs of Ruut's known recipes, and the
 profit table needs reagent quantities, but the data model has no recipe tables
 and no source is named. Candidates: `/professions` (known recipe ids, if
 Forever returns them) + `/data/wow/recipe/{id}` (reagents, if it exists for
 Forever), or the same DB2 export considered for item metadata.
 *Update 2026-12-16:* `/professions` returns `known_recipes[]` (ids + names),
-e.g. 47 Alchemy recipes. Still open: whether `/data/wow/recipe/{id}` returns
-reagents for Forever.
+e.g. 47 Alchemy recipes.
+*Resolved:* `/data/wow/recipe/{id}` returns reagents and the crafted item for
+all 74 of Ruut's known recipes (`spike/fixtures/recipes-known.json`). Recipes
+are stored in `recipes` / `recipe_reagents` and refreshed by the poller.
 
 ## D-005 Access JWT check covers assets, service token limited in-Worker — 2026-12-16
 `assets.run_worker_first: true` so the JWT check runs before the SPA is served,
@@ -48,19 +50,23 @@ policy scope; `INGEST_CLIENT_ID` optionally pins the exact token.
 `DEV_BYPASS_ACCESS=1` is honored only when the request hostname is localhost.
 Cost: every asset request is a Worker invocation, negligible for one user.
 
-## D-006 Vitest 5 without `@cloudflare/vitest-pool-workers` for now — 2026-12-16
+## D-006 Vitest 5 without `@cloudflare/vitest-pool-workers`; integration tests via `getPlatformProxy` — 2026-12-16
 `vitest@4.1.x` crashed npm 10's resolver here (`Cannot read properties of null
 (reading 'edgesOut')`); vitest 5.1.2 installs cleanly. pool-workers 0.23.0
-peers on vitest ^4.1, so Worker-runtime tests wait for a release that supports
-vitest 5. Current tests are pure logic or use a mocked `fetch` in Node.
-*Reopen:* when pool-workers supports vitest 5 (D1/R2 integration tests).
+peers on vitest ^4.1. Instead, `test/integration/harness.ts` gets real local
+D1/R2 (Miniflare) from wrangler's `getPlatformProxy`, applies `migrations/`,
+and drives the jobs and Hono app with a fixture-backed fake Blizzard API.
+Gap: code runs in Node, not workerd, so runtime-only quirks (e.g. the
+"Illegal invocation" `fetch` binding) still need a `vite preview` smoke test.
+*Reopen:* when pool-workers supports vitest 5.
 
-## D-007 `@pinta365/blizzard-api` is on JSR only — evaluation pending
+## D-007 `@pinta365/blizzard-api` is on JSR only — decided 2026-12-16: keep the wrapper
 Not on npm; published on JSR (`jsr:@pinta365/blizzard-api`, 0.9.2 on
 2026-12-07). The app uses a ~100-line typed fetch wrapper (`src/worker/blizzard.ts`)
 that handles the trailing-slash, realmless and namespace quirks explicitly.
-*Decide in phase 0:* whether the library's Forever methods cover enough to
-justify a JSR dependency.
+*Decided:* keep the wrapper. Phase 0 needed only ~10 endpoints, each with a
+Forever quirk the tests pin down; a JSR dependency would add a second registry
+for little gain.
 
 ## D-008 Note on `price_hourly` volume — 2026-12-16
 The brief estimates "low hundreds of thousands" of rows per month. With ~300
@@ -83,3 +89,46 @@ Neither the summary (`average_item_level`) nor equipped items (`level`) carry
 item level, and `/data/wow/item/{id}` 404s for ~39% of Ruut's gear.
 `char_snapshots.avg_item_level` stays NULL until an item-level source exists.
 The phase 1 "level/item-level timeline" becomes level only until then.
+
+## D-011 Web Push library: `@block65/webcrypto-web-push`, not `@pushforge/builder` — 2026-12-17
+The classic `web-push` needs Node crypto (no Workers). Of the Web Crypto ports,
+`@pushforge/builder` 2.0.5 (zero deps, advertises Workers) sends the legacy
+`Content-Encoding: aesgcm` draft scheme, not RFC 8291 `aes128gcm`; Apple's
+push service (the iPhone PWA case) accepts only `aes128gcm`.
+`@block65/webcrypto-web-push` 2.0.0 (MIT, one dep: `uint8array-extras` by
+sindresorhus) implements RFC 8291 + RFC 8188 + RFC 8292 VAPID.
+Verified, not trusted: `test/push.test.ts` has an independent RFC 8291
+decryptor that passes the RFC's Appendix A vector, decrypts the library's
+output, and checks the VAPID JWT signature, `aud` and `exp`.
+Not verifiable here: delivery through a real push service (Chromium's FCM
+registration host is blocked in the build sandbox). See docs/tasks.md.
+
+## D-012 Inventory is stored as per-container snapshots — 2026-12-17
+`inventory` rows alone can't represent an empty bank (no rows = "no data"), and
+bags and bank are scanned at different times. `inventory_snapshots`
+(character, container, ts) marks each scan; the `inventory_latest` view joins
+rows at each container's latest snapshot. The daily rollup keeps the last
+snapshot per character, container and day.
+
+## D-013 Alert and valuation price basis — 2026-12-17
+- **Alerts** compare the watchlist price with the hour's **min_buyout** (the
+  price you could buy at now, or would be undercut at), per house, with a 6 h
+  cooldown per rule claimed atomically so parallel house consumers can't
+  double-send. p10 would be more robust to a single odd listing but would miss
+  the one cheap listing a "below" alert exists to catch.
+- **Bags & bank value** = max(AH p10 less the AH cut, vendor sell price) per
+  unit; items with neither are counted as "unpriced", not zero.
+
+## D-014 Addon character matching — 2026-12-17
+The addon knows `UnitGUID` and name; the API knows character id and slug. The
+first upload binds the GUID to the only character with that name (case
+-insensitive, same faction); later uploads match by GUID. An unknown character
+is reported as `unmatched`, its upload is logged `partial` (not deduped), and
+the uploader resends within the hour, so data isn't lost if the addon is
+installed before the site first polls a character.
+
+## D-015 CSRF guard on API writes — 2026-12-17
+Access authenticates browsers with a cookie, and Hono's `c.req.json()` parses
+any content type, so a cross-site form could otherwise reach POST routes.
+Non-GET `/api/*` requests with a foreign `Origin` or `Sec-Fetch-Site:
+cross-site` are refused. The uploader sends no `Origin` and is unaffected.

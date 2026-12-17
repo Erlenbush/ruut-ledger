@@ -37,6 +37,17 @@ app.use("*", async (c, next) => {
 
 app.use("*", requireAccess);
 
+// CSRF: browsers send Origin on every cross-site POST/PUT/DELETE, and the Access
+// cookie may ride along. Refuse writes from any other origin. (The uploader sends no Origin.)
+app.use("/api/*", async (c, next) => {
+  if (c.req.method !== "GET" && c.req.method !== "HEAD") {
+    const origin = c.req.header("Origin");
+    if (origin && origin !== new URL(c.req.url).origin) return c.json({ error: "cross-origin request refused" }, 403);
+    if (c.req.header("Sec-Fetch-Site") === "cross-site") return c.json({ error: "cross-origin request refused" }, 403);
+  }
+  return next();
+});
+
 app.get("/api/health", (c) => c.json({ ok: true, identity: c.get("identity").kind }));
 
 
