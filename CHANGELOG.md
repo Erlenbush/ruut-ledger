@@ -30,7 +30,7 @@ Phases 1–4: character history, auction profit, the addon gold ledger and Web P
 - **Windows installer** — copies addon and uploader, writes a user-only config, registers a logon scheduled task.
 
 ### Tests
-- 68 Vitest tests including integration tests on local D1/R2 with real API fixtures, a cross-language ingest contract fixture, and an RFC 8291 test-vector oracle for push encryption; 14 Python tests; addon harness for both container APIs.
+- 69 Vitest tests including integration tests on local D1/R2 with real API fixtures, a cross-language ingest contract fixture, and an RFC 8291 test-vector oracle for push encryption; 14 Python tests; addon harness for both container APIs.
 
 ### Infrastructure
 - **CI** — typecheck, build, all test suites, contract-fixture freshness; deploy (migrations first) on main once Cloudflare secrets are set and placeholders are filled.

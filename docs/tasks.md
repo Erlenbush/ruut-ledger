@@ -18,7 +18,8 @@ Everything code-side is built and tested; these need your accounts, your PC or y
 - [ ] Set ACCESS_TEAM_DOMAIN in wrangler.jsonc to https://<team>.cloudflareaccess.com; copy the app's AUD tag #wowforever ⏫
 - [ ] `npx wrangler secret put` BLIZZARD_CLIENT_ID, BLIZZARD_CLIENT_SECRET, ACCESS_AUD #wowforever ⏫
 - [ ] `npm run vapid:keys`, then `npx wrangler secret put` VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT (mailto:you) #wowforever ⏫
-- [ ] Create a Cloudflare API token (template "Edit Cloudflare Workers" + D1 Edit); add GitHub repo secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID, then push to main (CI applies migrations and deploys) #wowforever ⏫
+- [ ] First deploy from the PC (creating a new Worker needs more rights than the CI token should have): `npx wrangler login`, `npm run db:migrate:remote`, `npm run deploy` #wowforever ⏫
+- [ ] For later deploys: API token from the "Edit Cloudflare Workers" template, plus Account → D1 → Edit (CI applies migrations); check its permission list before saving. Add GitHub repo secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID #wowforever
 - [ ] After first deploy: Workers dashboard shows workers.dev and preview URLs disabled #wowforever
 - [ ] After first deploy: open the site, check More → Data sources is green after :05 and :20 past the hour #wowforever
 - [ ] After a day: record per-house queue CPU time and D1 row growth in docs/phase0-findings.md (D-008) #wowforever
